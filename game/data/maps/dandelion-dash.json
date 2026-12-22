@@ -1,0 +1,15 @@
+{
+  "name": "Dandelion Dash",
+  "theme": "lawn",
+  "trackWidth": 72,
+  "lanes": [
+    { "track": [[-80, 180], [120, 180], [230, 280], [230, 560], [330, 645], [450, 560], [470, 260], [580, 140], [700, 250], [710, 570], [820, 660], [940, 570], [950, 260], [1060, 150], [1180, 250], [1190, 580], [1310, 660], [1440, 600], [1430, 480], [1300, 420], [900, 420], [500, 420], [120, 430], [-80, 440]] }
+  ],
+  "zones": [
+    { "kind": "flowers", "label": "Dandelion patch", "circle": [450, 110, 52] },
+    { "kind": "flowers", "label": "Dandelion patch", "circle": [940, 105, 48] },
+    { "kind": "tree", "label": "Tall tree", "circle": [1500, 210, 100] },
+    { "kind": "rock", "label": "Big rock", "circle": [1560, 720, 70] },
+    { "kind": "flowers", "label": "Dandelion patch", "circle": [90, 310, 60] }
+  ]
+}

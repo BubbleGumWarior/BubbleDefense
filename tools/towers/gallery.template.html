@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bubble Defense - Bug Yard</title>
+<meta name="claude:search" content="An interactive gallery of nine cartoony insect towers for a tower defense game, drawn as vector shapes and animated live. Pick a bug and a upgrade path, watch it aim and attack bubbles drifting along a dirt track, and drag it around a garden yard where the track, a ravine and a tall tree block placement. Also called a tower defense sprite viewer or bug zoo.">
+
+<style>
+:root{--ink:#3a2410;--paper:#f6ecd2;--leaf:#4f8a2c;--gold:#e8a82a;--soil:#6b4423}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#2f4a1e;color:var(--ink);font:15px/1.35 "Trebuchet MS",system-ui,sans-serif;min-height:100vh;
+  background:radial-gradient(120% 80% at 50% 0%,#3f6a26,#24391a)}
+header{padding:12px 14px 4px;color:#fdf3c8}
+header h1{margin:0;font-size:20px;letter-spacing:.3px}
+header p{margin:2px 0 0;font-size:12.5px;opacity:.8}
+#tabs{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}
+#tabs::-webkit-scrollbar{display:none}
+#tabs button{flex:none;border:0;border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;background:#e8dcb4;color:var(--ink);
+  box-shadow:0 2px 0 #b8a66a}
+#tabs button[aria-pressed=true]{background:var(--gold);box-shadow:0 2px 0 #a8720c}
+.wrap{position:relative;margin:2px 10px;border-radius:16px;overflow:hidden;box-shadow:0 6px 0 #1b2b12,0 10px 24px #0008;background:#7da04a}
+svg#stage{display:block;width:100%;height:auto;touch-action:none;cursor:grab;user-select:none}
+#toast{position:absolute;left:50%;top:10px;transform:translateX(-50%);background:#3a2410e6;color:#fff6d8;padding:5px 12px;border-radius:999px;
+  font-size:13px;font-weight:700;opacity:0;transition:opacity .15s;pointer-events:none;white-space:nowrap}
+#toast.on{opacity:1}
+.panel{margin:10px;padding:10px 12px;border-radius:14px;background:var(--paper);box-shadow:0 3px 0 #b8a66a}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.row button{flex:1 1 0;min-width:72px;border:0;border-radius:12px;padding:10px 6px;font:inherit;font-weight:700;background:#fff8e0;color:var(--ink);box-shadow:0 2px 0 #c8b676}
+.row button[aria-pressed=true]{background:var(--leaf);color:#fff;box-shadow:0 2px 0 #2c5a14}
+.row button small{display:block;font-weight:400;font-size:11px;opacity:.75}
+.act button{background:#ffe9a8}
+h2{margin:0 0 2px;font-size:18px}
+.meta{font-size:12.5px;opacity:.8;margin-bottom:6px}
+.legend{font-size:12px;opacity:.8;margin:6px 0 0}
+label{display:flex;gap:6px;align-items:center;font-size:13px;margin-top:8px}
+</style></head><body>
+<header><h1>Bug Yard</h1><p>The nine bugs, drawn as shapes and animated live. Drag anywhere on the yard to place a bug.</p></header>
+<nav id="tabs"></nav>
+<div class="wrap">
+  <svg id="stage" viewBox="0 0 520 300">
+    <defs>
+      <radialGradient id="gGrass" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#9fc25a"/><stop offset="1" stop-color="#5f8a34"/></radialGradient>
+      <radialGradient id="gBub" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".45" stop-color="#bfe8ff" stop-opacity=".45"/><stop offset="1" stop-color="#7ec4f0" stop-opacity=".75"/></radialGradient>
+      <radialGradient id="gDirt" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#d9b983"/><stop offset="1" stop-color="#b8935a"/></radialGradient>
+      <linearGradient id="gCrack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a0c"/><stop offset="1" stop-color="#4a3018"/></linearGradient>
+    </defs>
+    <rect width="520" height="300" fill="url(#gGrass)"/>
+    <g id="grassTufts" opacity=".5"></g>
+    <path id="trackEdge" fill="none" stroke="#8a6a3a" stroke-width="64" stroke-linecap="round"/>
+    <path id="track" fill="none" stroke="url(#gDirt)" stroke-width="56" stroke-linecap="round"/>
+    <path id="trackMid" fill="none" stroke="#e8d3a0" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" opacity=".7"/>
+    <g id="zones">
+      <g id="ravine"><ellipse cx="438" cy="64" rx="64" ry="26" fill="#5b3b1c" transform="rotate(-8 438 64)"/><ellipse cx="438" cy="66" rx="54" ry="19" fill="url(#gCrack)" transform="rotate(-8 438 64)"/><path d="M392 70 L404 60 L418 66 L430 56 L446 64 L462 54 L478 62" fill="none" stroke="#7a5a30" stroke-width="2.4" stroke-linecap="round"/></g>
+      <g id="tree"><ellipse cx="96" cy="84" rx="16" ry="9" fill="#00000030"/><rect x="88" y="56" width="16" height="30" rx="6" fill="#6b4423"/><circle cx="96" cy="48" r="42" fill="#3f7a2a"/><circle cx="76" cy="58" r="26" fill="#4f8a2c"/><circle cx="116" cy="54" r="28" fill="#4a8428"/><circle cx="90" cy="34" r="22" fill="#5f9a36"/></g>
+      <ellipse id="zoneTint1" cx="438" cy="64" rx="76" ry="38" fill="#ff3a2a" opacity="0" transform="rotate(-8 438 64)"/>
+      <circle id="zoneTint2" cx="96" cy="52" r="56" fill="#ff3a2a" opacity="0"/>
+    </g>
+    <g id="fxBelow"></g>
+    <g id="bubbles"></g>
+    <g id="ghostRing"><circle id="rangeC" r="100" fill="#ffffff" fill-opacity=".10" stroke="#fff" stroke-opacity=".75" stroke-width="2" stroke-dasharray="6 6"/><circle id="fpC" r="26" fill="none" stroke="#fff" stroke-width="2.5"/></g>
+    <g id="tower"><g id="tScale"><g id="rot"><g id="sq"><g id="shadowG"><ellipse cx="2" cy="6" rx="34" ry="30" fill="#000" opacity=".22"/></g><g id="art"></g></g></g></g></g>
+    <g id="fxAbove"></g>
+  </svg>
+  <div id="toast"></div>
+</div>
+
+<div class="panel"><div class="row" id="forms"></div></div>
+<div class="panel"><div class="row act">
+  <button id="bPlace">Place</button><button id="bUp">Upgrade</button><button id="bSell">Sell</button>
+</div>
+<label><input type="checkbox" id="reduce"> Reduce motion (turns off breathing, wing flutter, decorative particles)</label>
+<p class="legend">Green ring: legal spot. Red ring: on the track, in the ravine, under the tall tree, or off the map. Everything here is vector shapes moved by code.</p></div>
+<div class="panel" id="info"></div>
+
+<script>
+const DATA = /*DATA*/null;
+const NS = 'http://www.w3.org/2000/svg';
+const $ = (i) => document.getElementById(i);
+const BUGS = [
+  {id:'bee',name:'Bee',type:'Bolt',role:'Cheap, reliable single target. Place a few early and keep adding.',cost:200,fp:24,range:120,cd:.55,forms:['Scout','Rapid Stings','Piercing Stings','Homing & Range'],desc:['Plain scout bee.','Racing stripes, extra stingers, much faster fire.','A long silver spear-stinger that pierces bubbles.','Goggles and glowing antennae: longer range, never misses.']},
+  {id:'beetle',name:'Bombardier Beetle',type:'Burst',role:'Area blasts from a tail cannon. Best against Froth. Cannot hit what is right next to it.',cost:520,fp:30,range:135,cd:1.5,forms:['Base','Bigger Blast','Cluster Bombs','Rapid Mortar'],desc:['Orange cannon tail.','Swollen red-hot abdomen: huge blasts.','Several nozzles: bombs split into mini bombs.','Twin cannons: fast alternating fire.']},
+  {id:'spittlebug',name:'Spittlebug',type:'Lingering',role:'Spits foam that makes bubbles wet. Wet bubbles cannot go hazy and take extra damage from every tower.',cost:400,fp:26,range:105,cd:2.4,forms:['Base','Slippery Foam','Corrosive Foam','Flood Puddles'],desc:['A fluffy foam mound with a nymph peeking out.','Glossy foam: puddles slow bubbles a lot.','Acid foam: puddles also burn.','A water ring and two puddles per spit.']},
+  {id:'firefly',name:'Firefly',type:'Beam',role:'A steady beam that ramps up the longer it stays on one target. Melts tanks and bosses.',cost:600,fp:26,range:115,cd:0,forms:['Base','Focus','Multi-beam','Heatwave'],desc:['Lantern abdomen glows gold-green.','One big lens: faster, harder ramp.','Three lobes: hits several bubbles.','Hot orange glow: sets bubbles burning.']},
+  {id:'dragonfly',name:'Dragonfly',type:'Control',role:'Controls the pace of a fight. A pulse every 2 s slows bubbles. Counters Skimmers.',cost:450,fp:26,range:100,cd:2,forms:['Base','Deep Chill','Gale','Whirlwind'],desc:['Emerald-teal dragonfly.','Frosted wings: deep slow, brief freezes.','Bigger wings with wind streaks: pushes bubbles back.','Swirl ring: faster, wider, damaging pulses.']},
+  {id:'mosquito',name:'Mosquito',type:'Bolt',role:'The long-range sniper. Slow, hard-hitting needle that reaches most of the map.',cost:700,fp:24,range:240,cd:1.7,forms:['Base','Eagle Eye','Heavy','Marksman'],desc:['Thin body, long proboscis.','A scope eye with a golden ring: longest range.','Thick body and a huge needle: bigger hits, stuns.','A tiny hunter cap: hunts Menders.']},
+  {id:'cricket',name:'Cricket',type:'Support',role:'Does not attack. Its song buffs the bugs around it. The path picks which buff.',cost:500,fp:26,range:100,cd:1.8,forms:['Base','Chorus','Resonance','Serenade'],desc:['Wings raised as if singing.','Musical notes: faster firing for nearby bugs.','Speaker-like wings: more range.','Golden shimmer: extra coins from pops.']},
+  {id:'mantis',name:'Praying Mantis',type:'Burst',role:'Close-range sweeper. Slices everything around it. Great on a track corner.',cost:650,fp:30,range:74,cd:1.3,forms:['Base','Orbit Blades','Wide Sweep','Tornado'],desc:['Folded scythe arms.','Golden forearms with blades orbiting the bug.','Huge spread scythes and a wider sweep.','Wind spirals that pull bubbles in.']},
+  {id:'snail',name:'Snail',type:'Lingering',role:'The cheap slow-down. Leaves slime on the track. The path decides: glue, trap or poison.',cost:300,fp:26,range:88,cd:2.2,forms:['Base','Sticky','Sinkhole','Bog'],desc:['A friendly swirl-shell snail.','Amber glue: heavy slow and short stops.','Earthy shell over a dark hole: pulls bubbles in.','Mossy shell with mushrooms: poisonous slime.']},
+];
+const FORM_KEYS = ['base','p1','p2','p3'];
+
+// ---------- stage setup
+const TRACK_D = 'M-30 232 C 90 232 120 150 210 150 S 330 252 400 214 S 510 150 560 176';
+['trackEdge','track','trackMid'].forEach((i) => $(i).setAttribute('d', TRACK_D));
+const trackLen = $('track').getTotalLength();
+const trackPts = [];
+for (let i = 0; i <= 160; i++) { const p = $('track').getPointAtLength(trackLen * i / 160); trackPts.push([p.x, p.y]); }
+const at = (prog) => { const p = $('track').getPointAtLength(trackLen * Math.max(0, Math.min(1, prog))); return {x: p.x, y: p.y}; };
+for (let i = 0; i < 60; i++) {
+  const g = document.createElementNS(NS, 'path'); const x = Math.random() * 520, y = Math.random() * 300;
+  g.setAttribute('d', `M${x} ${y} l-2 -7 M${x} ${y} l0 -9 M${x} ${y} l2 -7`); g.setAttribute('stroke', '#3f6a1c'); g.setAttribute('stroke-width', 1.6); g.setAttribute('stroke-linecap', 'round'); g.setAttribute('fill', 'none');
+  $('grassTufts').appendChild(g);
+}
+const minTrackDist = (x, y) => { let m = 1e9; for (const [a, b] of trackPts) { const d = Math.hypot(a - x, b - y); if (d < m) m = d; } return m; };
+function legal(x, y, R) {
+  if (x < R + 6 || x > 514 - R || y < R + 6 || y > 294 - R) return {ok: false, why: 'Off the map'};
+  if (minTrackDist(x, y) < 28 + R) return {ok: false, why: 'On the track', zone: 0};
+  const rx = (x - 438) , ry = (y - 64);
+  if ((rx * rx) / ((64 + R) ** 2) + (ry * ry) / ((26 + R) ** 2) < 1) return {ok: false, why: 'Blocked area: ravine', zone: 1};
+  if (Math.hypot(x - 96, y - 54) < 46 + R) return {ok: false, why: 'Blocked area: tall tree', zone: 2};
+  return {ok: true, why: 'Good spot'};
+}
+
+// ---------- state
+const S = {bug: 'bee', form: 'base', x: 280, y: 214, face: 0, e: 0, recoil: 0, placeT: 1, upT: 0, sellT: -1, cd: 0.6, t: 0,
+  reduce: false, drag: null, shake: 0, ramp: 0, burst: 0, bubbles: [], puddles: [], anims: [], spawn: 0, lastBeam: []};
+const cur = () => BUGS.find((b) => b.id === S.bug);
+const R = () => cur().fp;
+
+function toast(msg, ms = 1100) { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), ms); }
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function addAnim(dur, fn, end) { S.anims.push({t0: S.t, dur, fn, end}); }
+const ease = {out: (p) => 1 - (1 - p) ** 3, back: (p) => 1 + 2.7 * (p - 1) ** 3 + 1.7 * (p - 1) ** 2};
+
+// ---------- tower art
+let layerEls = {}, wingPivot = [100, 90];
+function loadArt() {
+  const d = DATA[S.bug][S.form];
+  $('art').innerHTML = `<g transform="translate(-100,-100)"><defs>${d.defs}</defs>${d.body}</g>`;
+  layerEls = {}; $('art').querySelectorAll('[data-layer]').forEach((g) => (layerEls[g.dataset.layer] = g));
+  wingPivot = d.wingPivot || [100, 90];
+  $('fpC').setAttribute('r', R()); $('rangeC').setAttribute('r', cur().range);
+  const sh = $('shadowG').firstElementChild; sh.setAttribute('rx', R() * 1.1); sh.setAttribute('ry', R() * .95);
+}
+function setBug(id) {
+  S.bug = id; S.form = 'base'; S.bubbles.forEach((b) => b.el.remove()); S.bubbles = []; S.puddles.forEach((p) => p.el.remove()); S.puddles = [];
+  S.ramp = 0; S.cd = .5; loadArt(); fixPos(); build(); placeAnim();
+}
+function setForm(f) { S.form = f; loadArt(); S.upT = 1; S.e = 1; ring('#ffe49a', 50, .5); sparkles(S.x, S.y, 10, '#ffe49a'); build(); }
+function fixPos() { if (!legal(S.x, S.y, R()).ok) { const p = nearestLegal(S.x, S.y); S.x = p.x; S.y = p.y; } }
+function nearestLegal(x, y) { let best = null, bd = 1e9; for (let gx = 20; gx < 510; gx += 8) for (let gy = 20; gy < 290; gy += 8) { if (!legal(gx, gy, R()).ok) continue; const d = Math.hypot(gx - x, gy - y); if (d < bd) { bd = d; best = {x: gx, y: gy}; } } return best || {x, y}; }
+
+// ---------- effects helpers
+function ring(color, r1, dur, x = S.x, y = S.y, w = 4) {
+  const c = el('circle', {cx: x, cy: y, r: 4, fill: 'none', stroke: color, 'stroke-width': w, opacity: .9}, $('fxAbove'));
+  addAnim(dur, (p) => { c.setAttribute('r', 4 + (r1 - 4) * ease.out(p)); c.setAttribute('opacity', .9 * (1 - p)); c.setAttribute('stroke-width', w * (1 - p * .7)); }, () => c.remove());
+}
+function sparkles(x, y, n, color) {
+  if (S.reduce && n > 4) n = 4;
+  for (let i = 0; i < n; i++) {
+    const a = Math.random() * 6.283, sp = 18 + Math.random() * 38, c = el('circle', {r: 2 + Math.random() * 2.2, fill: color}, $('fxAbove'));
+    addAnim(.5 + Math.random() * .25, (p) => { c.setAttribute('cx', x + Math.cos(a) * sp * ease.out(p)); c.setAttribute('cy', y + Math.sin(a) * sp * ease.out(p) - p * 8); c.setAttribute('opacity', 1 - p); }, () => c.remove());
+  }
+}
+function dust(x, y) { if (S.reduce) return; for (let i = 0; i < 7; i++) { const a = i / 7 * 6.283, c = el('circle', {r: 5, fill: '#d9c08a'}, $('fxBelow')); addAnim(.5, (p) => { c.setAttribute('cx', x + Math.cos(a) * (14 + 26 * p)); c.setAttribute('cy', y + Math.sin(a) * (10 + 18 * p) + 8); c.setAttribute('r', 5 + 5 * p); c.setAttribute('opacity', .6 * (1 - p)); }, () => c.remove()); } }
+function coins(x, y) { for (let i = 0; i < 4; i++) { const c = el('circle', {r: 5, fill: '#ffd45e', stroke: '#a8780c', 'stroke-width': 1.6}, $('fxAbove')); const a = -1.9 + i * .8; addAnim(.8, (p) => { c.setAttribute('cx', x + Math.cos(a) * 38 * p); c.setAttribute('cy', y + Math.sin(a) * 38 * p + 80 * p * p - 4); c.setAttribute('opacity', 1 - p * p); }, () => c.remove()); } }
+function fly(a, b, dur, mk, arc, done) {
+  const e = mk(); $('fxAbove').appendChild(e);
+  const ang = Math.atan2(b.x - a.x, -(b.y - a.y)) * 180 / Math.PI;
+  addAnim(dur, (p) => { const x = a.x + (b.x - a.x) * p, y = a.y + (b.y - a.y) * p - (arc ? Math.sin(p * Math.PI) * arc : 0), sc = arc ? 1 + Math.sin(p * Math.PI) * .5 : 1; e.setAttribute('transform', `translate(${x} ${y}) rotate(${ang}) scale(${sc})`); }, () => { e.remove(); done && done(); });
+}
+const muzzle = (d = 22) => ({x: S.x + Math.sin(S.face * Math.PI / 180) * d, y: S.y - Math.cos(S.face * Math.PI / 180) * d});
+function hit(b, dmg, color = '#fff') { if (!b || b.dead) return; b.hp -= dmg; b.flash = 1; sparkles(b.x, b.y, 3, color); if (b.hp <= 0) pop(b); }
+function pop(b) { b.dead = true; sparkles(b.x, b.y, 9, '#ffe9a8'); ring('#fff', 22, .3, b.x, b.y, 3); }
+const inR = (x, y, r) => S.bubbles.filter((b) => !b.dead && Math.hypot(b.x - x, b.y - y) <= r);
+function explode(x, y, r, dmg) {
+  const c = el('circle', {cx: x, cy: y, r: 3, fill: '#ffb040'}, $('fxAbove')), c2 = el('circle', {cx: x, cy: y, r: 3, fill: 'none', stroke: '#fff2c0', 'stroke-width': 3}, $('fxAbove'));
+  addAnim(.35, (p) => { c.setAttribute('r', r * ease.out(p)); c.setAttribute('opacity', .8 * (1 - p)); c2.setAttribute('r', r * 1.15 * ease.out(p)); c2.setAttribute('opacity', 1 - p); }, () => { c.remove(); c2.remove(); });
+  inR(x, y, r + 10).forEach((b) => hit(b, dmg, '#ffb040'));
+}
+function puddle(x, y, r, life, mode) {
+  const col = mode === 'foam' ? ['#ffffff', '#cfe0e6'] : ['#a8c08a', '#7a9a5a'];
+  const g = el('g', {}, $('fxBelow')); el('ellipse', {cx: x, cy: y, rx: r, ry: r * .8, fill: col[0], 'fill-opacity': .9, stroke: col[1], 'stroke-width': 2.4}, g);
+  for (let i = 0; i < 5; i++) el('circle', {cx: x + (Math.random() - .5) * r, cy: y + (Math.random() - .5) * r * .7, r: 3 + Math.random() * 4, fill: '#fff', 'fill-opacity': .8}, g);
+  S.puddles.push({x, y, r, t: life, life, mode, el: g});
+}
+
+// ---------- bubbles
+function spawnBubble() { const g = el('g', {}, $('bubbles')); el('circle', {r: 14, fill: 'url(#gBub)', stroke: '#fff', 'stroke-opacity': .8, 'stroke-width': 1.6}, g); el('ellipse', {cx: -5, cy: -6, rx: 4, ry: 2.6, fill: '#fff', opacity: .9, transform: 'rotate(-30 -5 -6)'}, g); S.bubbles.push({prog: 0, hp: 3, slow: 1, el: g, x: -30, y: 232, flash: 0}); }
+
+// ---------- attacks
+const FIRE = {
+  bee(t) {
+    const n = S.form === 'p1' ? 2 : 1;
+    for (let i = 0; i < n; i++) setTimeout(() => {
+      const a = muzzle(24), b = S.form === 'p2' ? {x: t.x + (t.x - a.x) * .5, y: t.y + (t.y - a.y) * .5} : {x: t.x, y: t.y};
+      fly(a, b, .2, () => el('path', {d: 'M0 -8 L3.4 4 L-3.4 4 Z', fill: '#ffd45e', stroke: '#3a2410', 'stroke-width': 1.4}), 0, () => {});
+      setTimeout(() => hit(t, S.form === 'p2' ? 2 : 1, '#ffd45e'), 190);
+    }, i * 90);
+    S.e = .8; S.recoil = 3; S.burst = .2;
+  },
+  beetle(t) {
+    const a = muzzle(26), alt = S.form === 'p3' && (S.alt = !S.alt);
+    if (alt) a.x += 5;
+    const r = S.form === 'p1' ? 52 : 34;
+    fly(a, {x: t.x, y: t.y}, .55, () => { const g = el('g', {}, null); el('circle', {r: 7, fill: '#2a2018', stroke: '#000', 'stroke-width': 1.6}, g); el('circle', {cx: 4, cy: -6, r: 2.4, fill: '#ffb040'}, g); return g; }, 46, () => {
+      explode(t.x, t.y, S.form === 'p3' ? 24 : r, 1.2);
+      if (S.form === 'p2') for (let i = 0; i < 3; i++) { const ang = i * 2.094 + .5, b = {x: t.x + Math.cos(ang) * 34, y: t.y + Math.sin(ang) * 34}; fly({x: t.x, y: t.y}, b, .3, () => el('circle', {r: 4, fill: '#2a2018'}), 14, () => explode(b.x, b.y, 16, .8)); }
+    });
+    for (let i = 0; i < 4; i++) { const c = el('circle', {cx: a.x, cy: a.y, r: 4, fill: '#d6dadc'}, $('fxAbove')); const ang = S.face * Math.PI / 180; addAnim(.5, (p) => { c.setAttribute('cx', a.x + Math.sin(ang) * 14 * p + (i - 1.5) * 4 * p); c.setAttribute('cy', a.y - Math.cos(ang) * 14 * p - 8 * p); c.setAttribute('r', 4 + 5 * p); c.setAttribute('opacity', .6 * (1 - p)); }, () => c.remove()); }
+    S.e = 1; S.recoil = 7;
+  },
+  spittlebug(t) {
+    const a = muzzle(24), n = S.form === 'p3' ? 2 : 1;
+    for (let i = 0; i < n; i++) { const b = {x: t.x + (i ? 30 : 0), y: t.y + (i ? -10 : 0)}; fly(a, b, .55, () => el('circle', {r: 6, fill: '#fff', stroke: '#9fb4bf', 'stroke-width': 1.6}), 36, () => puddle(b.x, b.y, S.form === 'p1' ? 36 : 28, 3.5, 'foam')); }
+    S.e = .9; S.recoil = -2;
+  },
+  dragonfly(t) {
+    const r = cur().range, col = S.form === 'p1' ? '#bfeaff' : S.form === 'p2' ? '#ffffff' : '#c8fff0';
+    ring(col, r, .6, S.x, S.y, 6); setTimeout(() => ring(col, r * .8, .5, S.x, S.y, 3), 120);
+    inR(S.x, S.y, r).forEach((b) => { b.slowT = 1.8; b.slowV = S.form === 'p1' ? .35 : .55; if (S.form === 'p2') b.prog = Math.max(0, b.prog - .05); if (S.form === 'p3') hit(b, 1, '#c8fff0'); });
+    S.burst = .6; S.e = .6;
+    if (!S.reduce) for (let i = 0; i < 6; i++) { const ang = i / 6 * 6.283; const l = el('path', {d: 'M0 0 q6 -8 14 -3', fill: 'none', stroke: '#fff', 'stroke-width': 2.4, 'stroke-linecap': 'round'}, $('fxAbove')); addAnim(.6, (p) => { const rr = 20 + (r - 20) * ease.out(p); l.setAttribute('transform', `translate(${S.x + Math.cos(ang) * rr} ${S.y + Math.sin(ang) * rr}) rotate(${ang * 57.3 + 90})`); l.setAttribute('opacity', 1 - p); }, () => l.remove()); }
+  },
+  mosquito(t) {
+    S.recoil = -6; S.e = .5; const a = muzzle(30), b = {x: a.x + (t.x - a.x) * 1.15, y: a.y + (t.y - a.y) * 1.15};
+    setTimeout(() => { const l = el('line', {x1: a.x, y1: a.y, x2: b.x, y2: b.y, stroke: '#eef4f8', 'stroke-width': 2.6, 'stroke-linecap': 'round'}, $('fxAbove')); const g = el('circle', {cx: a.x, cy: a.y, r: 6, fill: '#fff'}, $('fxAbove')); addAnim(.2, (p) => { l.setAttribute('opacity', 1 - p); g.setAttribute('opacity', 1 - p); g.setAttribute('r', 6 + 6 * p); }, () => { l.remove(); g.remove(); }); hit(t, S.form === 'p2' ? 3 : 2, '#fff'); S.recoil = 5; }, 160);
+  },
+  cricket() {
+    ring('#ffd45e', cur().range, .7, S.x, S.y, 4); ring('#fff2b0', cur().range * .6, .6, S.x, S.y, 2);
+    S.burst = .8; S.e = .5;
+    if (!S.reduce) for (let i = 0; i < 3; i++) { const g = el('g', {}, $('fxAbove')); el('ellipse', {cx: 0, cy: 0, rx: 4.4, ry: 3.2, fill: S.form === 'p3' ? '#ffd45e' : '#fff6d0', stroke: '#3a2410', 'stroke-width': 1.5, transform: 'rotate(-20)'}, g); el('path', {d: 'M3.6 -1 L3.6 -12 Q9 -10 7.4 -5', fill: 'none', stroke: '#3a2410', 'stroke-width': 1.8, 'stroke-linecap': 'round'}, g); const ox = (i - 1) * 22, ph = i * .7; addAnim(1.2, (p) => { g.setAttribute('transform', `translate(${S.x + ox + Math.sin(p * 9 + ph) * 6} ${S.y - 26 - p * 50})`); g.setAttribute('opacity', 1 - p * p); }, () => g.remove()); }
+  },
+  mantis(t) {
+    const r = S.form === 'p2' ? 66 : 48;
+    const arcEl = el('path', {d: `M${S.x - r} ${S.y} A${r} ${r} 0 1 1 ${S.x + r} ${S.y}`, fill: 'none', stroke: S.form === 'p1' ? '#ffe49a' : '#e8ffc8', 'stroke-width': 7, 'stroke-linecap': 'round', opacity: .95}, $('fxAbove'));
+    const a0 = S.face - 90; addAnim(.32, (p) => { arcEl.setAttribute('transform', `rotate(${a0 + 360 * ease.out(p)} ${S.x} ${S.y})`); arcEl.setAttribute('opacity', .95 * (1 - p * .8)); }, () => arcEl.remove());
+    inR(S.x, S.y, r + 8).forEach((b) => hit(b, 1.5, '#d8f58a'));
+    if (S.form === 'p3') inR(S.x, S.y, 100).forEach((b) => { b.slowT = 1.2; b.slowV = .5; });
+    S.arms = 1; S.e = .8;
+  },
+  snail(t) {
+    const a = muzzle(20), b = {x: t.x, y: t.y};
+    fly(a, b, .6, () => el('circle', {r: 6, fill: '#b8d8a0', stroke: '#6a8a52', 'stroke-width': 1.6}), 30, () => puddle(b.x, b.y, S.form === 'p3' ? 34 : 28, 4, 'slime'));
+    S.e = .7; S.recoil = -2;
+  },
+};
+
+function frame(now) {
+  const dt = Math.min(.05, (now - (frame.last || now)) / 1000); frame.last = now; S.t += dt;
+  // bubbles
+  S.spawn -= dt; if (S.spawn <= 0 && S.bubbles.length < 5) { spawnBubble(); S.spawn = 2.6; }
+  for (const b of S.bubbles) {
+    if (b.slowT > 0) { b.slowT -= dt; b.sl = b.slowV; } else b.sl = 1;
+    let sp = 46 * (b.sl || 1);
+    for (const p of S.puddles) if (Math.hypot(b.x - p.x, b.y - p.y) < p.r) { sp *= p.mode === 'foam' ? (S.form === 'p1' ? .35 : .55) : (S.form === 'p1' ? .3 : .5); if (S.form === 'p2' && p.mode === 'foam') b.hp -= .5 * dt; if (S.form === 'p3' && p.mode === 'slime') b.hp -= 1 * dt; if (S.form === 'p2' && p.mode === 'slime') { b.prog = b.prog; } }
+    b.prog += sp * dt / trackLen; const p = at(b.prog); b.x = p.x; b.y = p.y; b.flash = Math.max(0, (b.flash || 0) - dt * 5);
+    b.el.setAttribute('transform', `translate(${b.x} ${b.y}) scale(${1 + b.flash * .18})`);
+    if (b.hp <= 0 && !b.dead) pop(b);
+    if (b.prog >= 1) b.dead = true;
+  }
+  S.bubbles = S.bubbles.filter((b) => { if (b.dead) { b.el.remove(); return false; } return true; });
+  S.puddles = S.puddles.filter((p) => { p.t -= dt; p.el.setAttribute('opacity', Math.min(1, p.t / 1)); if (p.t <= 0) { p.el.remove(); return false; } return true; });
+
+  // targeting
+  const c = cur(), placed = !S.drag && S.sellT < 0 && S.placeT >= 1;
+  const inRange = S.bubbles.filter((b) => { const d = Math.hypot(b.x - S.x, b.y - S.y); return d <= c.range && d > (S.bug === 'beetle' ? 36 : 0); }).sort((a, b) => b.prog - a.prog);
+  const target = inRange[0];
+  if (target) { const want = Math.atan2(target.x - S.x, -(target.y - S.y)) * 180 / Math.PI; let d = ((want - S.face + 540) % 360) - 180; S.face += d * Math.min(1, dt * 12); }
+  else if (!S.reduce) S.face += Math.sin(S.t * .8) * .25;
+  if (placed) {
+    S.cd -= dt * (S.bug === 'bee' && S.form === 'p1' ? 1.8 : S.bug === 'beetle' && S.form === 'p3' ? 2 : 1);
+    if (S.bug === 'firefly') { // continuous beam
+      const targets = inRange.slice(0, S.form === 'p2' ? 3 : 1);
+      if (targets.length) { S.ramp = Math.min(1, S.ramp + dt / (S.form === 'p1' ? 1.8 : 3)); targets.forEach((tg) => hit2(tg, (1.5 + (S.form === 'p3' ? 1 : 0)) * (1 + S.ramp * (S.form === 'p1' ? 4 : 2)) * dt)); } else S.ramp = Math.max(0, S.ramp - dt * 2);
+      drawBeams(targets);
+    } else if (S.cd <= 0 && (target || S.bug === 'cricket' || S.bug === 'dragonfly' && S.bubbles.some((b) => Math.hypot(b.x - S.x, b.y - S.y) <= c.range))) { S.cd = c.cd; FIRE[S.bug](target); }
+  } else clearBeams();
+  if (S.bug === 'mantis' && S.form === 'p1') orbit(); else clearOrbit();
+
+  // anims
+  S.anims = S.anims.filter((a) => { const p = Math.min(1, (S.t - a.t0) / a.dur); a.fn(p); if (p >= 1) { a.end && a.end(); return false; } return true; });
+
+  // tower transform
+  S.e *= Math.exp(-dt * 9); S.recoil *= Math.exp(-dt * 12); S.burst *= Math.exp(-dt * 6); S.arms = (S.arms || 0) * Math.exp(-dt * 8);
+  const ghost = !!S.drag, px = ghost ? S.drag.x : S.x, py = ghost ? S.drag.y : S.y;
+  let sc = .42 * (S.reduce ? 1 : 1 + .02 * Math.sin(S.t * 2));
+  if (S.placeT < 1) { S.placeT = Math.min(1, S.placeT + dt / .5); const p = S.placeT; sc *= 1 + .6 * (1 - ease.back(p)) * (1 - p); if (p >= 1) dust(S.x, S.y); }
+  if (S.upT > 0) { S.upT = Math.max(0, S.upT - dt * 2.2); sc *= 1 + .22 * Math.sin(S.upT * Math.PI); }
+  if (S.sellT >= 0) { S.sellT += dt / .4; sc *= Math.max(0, 1 - S.sellT); if (S.sellT >= 1) { S.sellT = -1; sparkles(S.x, S.y, 12, '#fff2c0'); coins(S.x, S.y); toast('Sold for ' + Math.round(c.cost * .7) + ' coins'); setTimeout(placeAnim, 900); $('tower').style.display = 'none'; } }
+  const sh = S.shake > 0 ? Math.sin(S.t * 60) * 4 * S.shake : 0; S.shake = Math.max(0, S.shake - dt * 4);
+  $('tower').setAttribute('transform', `translate(${px + sh} ${py})`);
+  $('tScale').setAttribute('transform', `scale(${sc / .42 * (ghost ? 1.05 : 1)})`);
+  $('tower').setAttribute('opacity', ghost ? .88 : 1);
+  $('rot').setAttribute('transform', `rotate(${S.face}) translate(0 ${S.recoil})`);
+  $('sq').setAttribute('transform', `scale(${.42 * (1 + .12 * S.e)} ${.42 * (1 - .09 * S.e)})`);
+  // layers
+  if (layerEls.wings) { const f = S.reduce ? .96 : .78 + .22 * Math.abs(Math.sin(S.t * (28 + 12 * S.burst))); const [wx, wy] = wingPivot; layerEls.wings.setAttribute('transform', `translate(${wx} ${wy}) scale(1 ${f}) translate(${-wx} ${-wy})`); }
+  if (layerEls.glow) layerEls.glow.setAttribute('opacity', (.55 + .35 * Math.sin(S.t * 3)) * (.6 + S.ramp * .8));
+  if (layerEls.arms) layerEls.arms.setAttribute('transform', `translate(0 ${-10 * S.arms})`);
+  if (layerEls.shell && !S.reduce) layerEls.shell.setAttribute('transform', `rotate(${Math.sin(S.t * 1.6) * 1.8} 100 112)`);
+  if (S.bug === 'cricket' && layerEls.body && !S.reduce) layerEls.body.setAttribute('transform', `rotate(${Math.sin(S.t * 24) * 1.2 * (.3 + S.burst)} 100 110)`);
+  // rings
+  const lg = legal(px, py, R()), col = !ghost ? 'none' : lg.ok ? '#6dff6d' : '#ff5a4a';
+  const showRange = ghost || S.sel;
+  $('rangeC').setAttribute('cx', px); $('rangeC').setAttribute('cy', py); $('rangeC').setAttribute('visibility', showRange ? 'visible' : 'hidden');
+  $('rangeC').setAttribute('stroke', ghost ? col : '#fff'); $('rangeC').setAttribute('fill', ghost ? col : '#fff'); $('rangeC').setAttribute('fill-opacity', ghost ? .14 : .1);
+  $('fpC').setAttribute('cx', px); $('fpC').setAttribute('cy', py); $('fpC').setAttribute('visibility', showRange ? 'visible' : 'hidden'); $('fpC').setAttribute('stroke', ghost ? col : '#fff');
+  const zt = (i, v) => $('zoneTint' + i).setAttribute('opacity', v);
+  zt(1, ghost ? .22 + .08 * Math.sin(S.t * 6) : 0); zt(2, ghost ? .22 + .08 * Math.sin(S.t * 6) : 0);
+  if (ghost) { S.drag.lg = lg; $('stage').dataset.why = lg.why; if (S.drag.why !== lg.why) { S.drag.why = lg.why; if (!lg.ok) toast(lg.why, 1200); else $('toast').classList.remove('on'); } }
+  requestAnimationFrame(frame);
+}
+function hit2(b, d) { b.hp -= d; b.flash = .4; if (b.hp <= 0 && !b.dead) pop(b); }
+let beamEls = [];
+function clearBeams() { beamEls.forEach((e) => e.remove()); beamEls = []; }
+function drawBeams(ts) {
+  while (beamEls.length < ts.length * 2) beamEls.push(el('line', {'stroke-linecap': 'round'}, $('fxAbove')));
+  while (beamEls.length > ts.length * 2) beamEls.pop().remove();
+  const m = muzzle(0), hot = S.form === 'p3';
+  ts.forEach((t, i) => { const w = 3 + S.ramp * 7, o = hot ? ['#ff6a2a', '#ffd08a'] : ['#e8ff6a', '#ffffff'];
+    const a = beamEls[i * 2], b = beamEls[i * 2 + 1], g = {x: S.x + Math.sin((S.face + 180) * Math.PI / 180) * -6, y: S.y};
+    const bx = S.x - Math.sin(S.face * Math.PI / 180) * -0, by = S.y;
+    [a, b].forEach((l) => { l.setAttribute('x1', bx); l.setAttribute('y1', by); l.setAttribute('x2', t.x); l.setAttribute('y2', t.y); });
+    a.setAttribute('stroke', o[0]); a.setAttribute('stroke-width', w * 1.8); a.setAttribute('opacity', .45); b.setAttribute('stroke', o[1]); b.setAttribute('stroke-width', w * .6); b.setAttribute('opacity', .95);
+    // shimmer
+    a.setAttribute('stroke-dasharray', S.reduce ? '' : `${6 + Math.sin(S.t * 20) * 3} 3`);
+  });
+}
+let orbitEls = [];
+function orbit() { if (!orbitEls.length) for (let i = 0; i < 2; i++) orbitEls.push(el('path', {d: 'M0 -9 L5 0 L0 9 L-5 0 Z', fill: '#ffd45e', stroke: '#3a2410', 'stroke-width': 1.6}, $('fxAbove'))); orbitEls.forEach((e, i) => { const a = S.t * 3.4 + i * 3.1416, x = S.x + Math.cos(a) * 44, y = S.y + Math.sin(a) * 44; e.setAttribute('transform', `translate(${x} ${y}) rotate(${a * 57.3 + 90})`); inR(x, y, 16).forEach((b) => { if (!b.orb || S.t - b.orb > .5) { b.orb = S.t; hit(b, .7, '#ffd45e'); } }); }); }
+function clearOrbit() { orbitEls.forEach((e) => e.remove()); orbitEls = []; }
+
+// ---------- actions
+function placeAnim() { $('tower').style.display = ''; S.placeT = 0; ring('#ffffff', 48, .5, S.x, S.y, 3); }
+$('bPlace').onclick = () => { fixPos(); placeAnim(); };
+$('bUp').onclick = () => { const i = FORM_KEYS.indexOf(S.form); setForm(FORM_KEYS[(i + 1) % 4]); build(); };
+$('bSell').onclick = () => { if (S.sellT < 0 && $('tower').style.display !== 'none') S.sellT = 0; };
+$('reduce').onchange = (e) => { S.reduce = e.target.checked; };
+
+// ---------- drag to place
+const stage = $('stage');
+function pt(ev) { const r = stage.getBoundingClientRect(); return {x: (ev.clientX - r.left) / r.width * 520, y: (ev.clientY - r.top) / r.height * 300}; }
+stage.addEventListener('pointerdown', (ev) => { stage.setPointerCapture(ev.pointerId); const p = pt(ev); S.drag = {x: p.x, y: p.y - 22, from: {x: S.x, y: S.y}}; S.sel = true; });
+stage.addEventListener('pointermove', (ev) => { if (!S.drag) return; const p = pt(ev); S.drag.x = p.x; S.drag.y = p.y - 22; });
+function endDrag() {
+  if (!S.drag) return; const d = S.drag; S.drag = null; const lg = legal(d.x, d.y, R());
+  if (lg.ok) { S.x = d.x; S.y = d.y; S.bubbles.forEach(() => 0); placeAnim(); toast('Placed'); }
+  else { S.shake = 1; toast(lg.why, 1400); }
+}
+stage.addEventListener('pointerup', endDrag); stage.addEventListener('pointercancel', endDrag);
+
+// ---------- UI build
+function build() {
+  const c = cur();
+  $('tabs').innerHTML = ''; BUGS.forEach((b) => { const bt = document.createElement('button'); bt.textContent = b.name; bt.setAttribute('aria-pressed', b.id === S.bug); bt.onclick = () => setBug(b.id); $('tabs').appendChild(bt); });
+  $('forms').innerHTML = ''; FORM_KEYS.forEach((k, i) => { const bt = document.createElement('button'); bt.innerHTML = `${i ? 'Path ' + i : 'Base'}<small>${c.forms[i]}</small>`; bt.setAttribute('aria-pressed', k === S.form); bt.onclick = () => { if (k !== S.form) { setForm(k); } }; $('forms').appendChild(bt); });
+  const i = FORM_KEYS.indexOf(S.form);
+  $('info').innerHTML = `<h2>${c.name}</h2><div class="meta">${c.type} &middot; base cost ${c.cost} &middot; footprint ${c.fp > 28 ? 'large' : c.fp > 25 ? 'medium' : 'small'}</div><div>${c.role}</div><div class="meta" style="margin-top:8px"><b>${i ? 'Path ' + i + ': ' : 'Base: '}${c.forms[i]}.</b> ${c.desc[i]}</div>`;
+}
+loadArt(); fixPos(); build(); placeAnim(); S.sel = true;
+requestAnimationFrame(frame);
+</script></body></html>

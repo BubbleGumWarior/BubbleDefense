@@ -1,0 +1,88 @@
+{
+  "challenges": [
+    {
+      "id": "rush",
+      "name": "Rush",
+      "say": "Rush! Fast bubbles, packed tight.",
+      "rounds": [
+        15
+      ],
+      "kind": "drifter",
+      "count": 1.0,
+      "gap": 0.6,
+      "haste": 1.5,
+      "layers": -2,
+      "reward": 6
+    },
+    {
+      "id": "rush-late",
+      "name": "Rush",
+      "say": "Rush! A flood of fast bubbles.",
+      "rounds": [
+        45,
+        75,
+        105,
+        135
+      ],
+      "kind": "drifter",
+      "count": 1.3,
+      "gap": 0.5,
+      "haste": 2.0,
+      "reward": 6
+    },
+    {
+      "id": "fog",
+      "name": "Fog",
+      "say": "Fog rolls in! Every bubble is a Mirage.",
+      "rounds": [
+        25
+      ],
+      "mirage": true,
+      "count": 1.0,
+      "reward": 6
+    },
+    {
+      "id": "fog-late",
+      "name": "Fog",
+      "say": "Thick fog! Every bubble is a Mirage, and there are more.",
+      "rounds": [
+        55,
+        85,
+        115,
+        145
+      ],
+      "mirage": true,
+      "count": 1.3,
+      "gap": 0.8,
+      "reward": 6
+    },
+    {
+      "id": "parade",
+      "name": "Armour parade",
+      "say": "Armour parade! Wardens, and nothing but.",
+      "rounds": [
+        35
+      ],
+      "kind": "warden",
+      "count": 0.5,
+      "gap": 1.2,
+      "layers": 3,
+      "reward": 8
+    },
+    {
+      "id": "parade-late",
+      "name": "Armour parade",
+      "say": "Armour parade! A long column of heavy Wardens.",
+      "rounds": [
+        65,
+        95,
+        125
+      ],
+      "kind": "warden",
+      "count": 0.3,
+      "gap": 1.0,
+      "layers": 0,
+      "reward": 8
+    }
+  ]
+}

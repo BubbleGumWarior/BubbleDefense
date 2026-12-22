@@ -1,0 +1,127 @@
+{
+ "order": [
+  "legs",
+  "backwings",
+  "body",
+  "arms",
+  "wings",
+  "top"
+ ],
+ "heroes": {
+  "honey": {
+   "wingPivot": [
+    100,
+    92
+   ],
+   "layers": {
+    "legs": "honey-legs.svg",
+    "body": "honey-body.svg",
+    "wings": "honey-wings.svg",
+    "top": "honey-top.svg"
+   }
+  },
+  "stag": {
+   "wingPivot": null,
+   "layers": {
+    "legs": "stag-legs.svg",
+    "body": "stag-body.svg",
+    "top": "stag-top.svg"
+   }
+  },
+  "luna": {
+   "wingPivot": [
+    100,
+    92
+   ],
+   "layers": {
+    "legs": "luna-legs.svg",
+    "backwings": "luna-backwings.svg",
+    "body": "luna-body.svg",
+    "top": "luna-top.svg"
+   }
+  },
+  "vex": {
+   "wingPivot": null,
+   "layers": {
+    "legs": "vex-legs.svg",
+    "body": "vex-body.svg",
+    "top": "vex-top.svg"
+   }
+  },
+  "queen": {
+   "wingPivot": [
+    100,
+    94
+   ],
+   "layers": {
+    "legs": "queen-legs.svg",
+    "backwings": "queen-backwings.svg",
+    "body": "queen-body.svg",
+    "top": "queen-top.svg"
+   }
+  },
+  "monarch": {
+   "wingPivot": [
+    100,
+    100
+   ],
+   "layers": {
+    "legs": "monarch-legs.svg",
+    "backwings": "monarch-backwings.svg",
+    "body": "monarch-body.svg",
+    "top": "monarch-top.svg"
+   }
+  },
+  "brewster": {
+   "wingPivot": null,
+   "layers": {
+    "body": "brewster-body.svg",
+    "arms": "brewster-arms.svg",
+    "top": "brewster-top.svg"
+   },
+   "stages": [
+    {
+     "level": 10,
+     "layers": {
+      "top": "brewster-l10-top.svg"
+     }
+    },
+    {
+     "level": 20,
+     "layers": {
+      "arms": "brewster-l20-arms.svg",
+      "top": "brewster-l20-top.svg"
+     }
+    }
+   ]
+  },
+  "silk": {
+   "wingPivot": null,
+   "layers": {
+    "legs": "silk-legs.svg",
+    "body": "silk-body.svg",
+    "top": "silk-top.svg"
+   }
+  },
+  "rolo": {
+   "wingPivot": null,
+   "layers": {
+    "legs": "rolo-legs.svg",
+    "body": "rolo-body.svg",
+    "top": "rolo-top.svg"
+   }
+  },
+  "dot": {
+   "wingPivot": [
+    100,
+    124
+   ],
+   "layers": {
+    "legs": "dot-legs.svg",
+    "backwings": "dot-backwings.svg",
+    "body": "dot-body.svg",
+    "top": "dot-top.svg"
+   }
+  }
+ }
+}

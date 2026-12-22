@@ -1,0 +1,675 @@
+{
+  "rules": {"points": 9, "capstonesPerBug": 1, "tierPrices": [0.4, 0.6, 1.4], "sellBack": 0.7},
+  "towers": [
+    {"id": "bee", "late": [1500, 5000, 25000], "lateBoost": [1.1, 1.15, 1.25], "name": "Bee", "cost": 200, "footprint": 36, "range": 230, "minRange": 0, "cooldown": 0.7, "pops": 1, "base": {"shots": 1, "pierce": 1},
+      "about": "A cheap all-rounder. Good against long lines of ordinary bubbles, and it can be built into rapid fire, deep piercing or long range.",
+      "shot": "Fires a very fast sting, aimed a little ahead of where the bubble will be. It flies straight and stops at the first bubble it hits. Pierce carries it into more, and Homing lets it steer.",
+      "paths": [
+        { "name": "Rapid Stings", "tiers": [
+          {"name": "Quick Wings", "desc": "Attacks 25% faster", "mods": {"rate": 0.25}},
+          {"name": "Twin Sting", "desc": "2 stings per shot", "mods": {"shots": 1}},
+          {"name": "Buzz Saw", "desc": "Attacks 30% faster", "mods": {"rate": 0.3}},
+          {"name": "Hail", "desc": "3-sting fan", "mods": {"shots": 1, "fan": 1}},
+          {"name": "Frenzy", "desc": "Attacks 40% faster", "mods": {"rate": 0.4}},
+          {"name": "Stinger Storm", "desc": "5-sting fan, attacks 50% faster again", "mods": {"shots": 2, "rateX": 0.5}}
+        ] },
+        { "name": "Piercing Stings", "tiers": [
+          {"name": "Sharp Tips", "desc": "Pierces 2 bubbles", "mods": {"pierce": 1}},
+          {"name": "Barbed", "desc": "Strips 1 more layer", "mods": {"pops": 1}},
+          {"name": "Long Lance", "desc": "Pierces 3 bubbles", "mods": {"pierce": 1}},
+          {"name": "Lancer", "desc": "Pierces 4 bubbles", "mods": {"pierce": 1}},
+          {"name": "Skewer", "desc": "Pierces 5, 1 more layer", "mods": {"pierce": 1, "pops": 1}},
+          {"name": "Impaler", "desc": "Pierces all, stronger with each bubble hit", "mods": {"pierce": 99, "ramp": 1}}
+        ] },
+        { "name": "Homing and Range", "tiers": [
+          {"name": "Keen Eyes", "desc": "15% more range", "mods": {"range": 0.15}},
+          {"name": "Homing", "desc": "Stings never miss", "mods": {"homing": 1}},
+          {"name": "Scout Flight", "desc": "25% more range, sees at night", "mods": {"range": 0.25, "nightSight": 1}},
+          {"name": "Tracker", "desc": "Re-aims if its target is gone", "mods": {"retarget": 1}},
+          {"name": "Hawk Eyes", "desc": "40% more range", "mods": {"range": 0.4}},
+          {"name": "Hawk Swarm", "desc": "Each volley hits every bubble in range", "mods": {"volleyAll": 1}}
+        ] }
+      ] },
+    {"id": "beetle", "late": [4500, 14000, 55000], "lateBoost": [1.1, 1.25, 1.5], "name": "Bombardier Beetle", "cost": 520, "footprint": 48, "range": 270, "minRange": 80, "cooldown": 1.45, "pops": 2, "base": {"pierce": 6, "bombs": 1, "blast": 85},
+      "about": "Area damage against tight crowds. It cannot aim at anything very close, so set it back from the track.",
+      "shot": "Lobs an acid bomb in a high arc at where the lead bubble will be. It bursts on landing and strips layers from every bubble in the blast, up to its pierce. A fast bubble can slip clear while the bomb is in the air.",
+      "paths": [
+        { "name": "Bigger Blast", "tiers": [
+          {"name": "Wide Spray", "desc": "20% bigger blast", "mods": {"pierce": 1, "radius": 0.2}},
+          {"name": "Hot Acid", "desc": "Strips 1 more layer", "mods": {"pops": 1}},
+          {"name": "Big Bladder", "desc": "15% bigger blast", "mods": {"pierce": 1, "radius": 0.15}},
+          {"name": "Shockwave", "desc": "Blast knocks bubbles back", "mods": {"knock": 15}},
+          {"name": "Mega Bladder", "desc": "15% bigger blast", "mods": {"pierce": 2, "radius": 0.15}},
+          {"name": "Volcanic Vent", "desc": "Blast leaves a burning ring", "mods": {"pierce": 7, "radius": 0.1, "burnRing": 1}}
+        ] },
+        { "name": "Cluster Bombs", "tiers": [
+          {"name": "Twin Pods", "desc": "2 bombs per shot", "mods": {"bombs": 1}},
+          {"name": "Cluster", "desc": "Bombs split into 3", "mods": {"minis": 3}},
+          {"name": "Seeker Pods", "desc": "Mini bombs seek bubbles", "mods": {"seek": 1}},
+          {"name": "Carpet", "desc": "Bombs split into 5", "mods": {"minis": 2, "pierce": 2}},
+          {"name": "Pod Factory", "desc": "Bombs split into 6", "mods": {"minis": 1}},
+          {"name": "Barrage", "desc": "6 mini bombs along the track each shot", "mods": {"barrage": 6, "pierce": 4}}
+        ] },
+        { "name": "Rapid Mortar", "tiers": [
+          {"name": "Quick Reload", "desc": "Fires 25% faster", "mods": {"rate": 0.25}},
+          {"name": "Twin Tubes", "desc": "Alternating tubes, 30% faster", "mods": {"rate": 0.3}},
+          {"name": "Auto Loader", "desc": "Fires 50% faster", "mods": {"rate": 0.5}},
+          {"name": "Rolling Fire", "desc": "Fires 100% faster", "mods": {"rate": 1}},
+          {"name": "Hot Barrels", "desc": "Strips 1 more layer", "mods": {"pops": 1, "pierce": 2}},
+          {"name": "Gatling Mortar", "desc": "Near-constant small blasts", "mods": {"rate": 1.5, "radius": -0.2, "pierce": 3}}
+        ] }
+      ] },
+    {"id": "spittlebug", "late": [2200, 6500, 24000], "lateBoost": [1.1, 1.15, 1.25], "name": "Spittlebug", "cost": 400, "footprint": 42, "range": 220, "minRange": 0, "cooldown": 2.5, "pops": 0, "base": {"pierce": 6, "puddles": 1, "blob": 62, "duration": 4, "slow": 0.38, "wet": 0.15},
+      "about": "A support bug. It pops nothing at first, but it slows the crowd and makes it easier for everyone else to pop.",
+      "shot": "Lobs a blob of foam onto the track just ahead of the crowd. It lands as a puddle that lasts a few seconds. Bubbles in it slow down and are wet, so they take more from every hit, and a Mirage standing in foam cannot turn hazy.",
+      "paths": [
+        { "name": "Slippery Foam", "tiers": [
+          {"name": "Wide Puddle", "desc": "25% bigger puddles", "mods": {"pierce": 1, "radius": 0.25}},
+          {"name": "Slick", "desc": "Foam slows bubbles by 45%", "mods": {"slow": 0.07}},
+          {"name": "Long Lasting", "desc": "Foam lasts 50% longer", "mods": {"lasts": 0.5}},
+          {"name": "Ice Rink", "desc": "Foam slows bubbles by 55%", "mods": {"slow": 0.1}},
+          {"name": "Deep Foam", "desc": "50% bigger puddles", "mods": {"pierce": 3, "radius": 0.5}},
+          {"name": "Foam Party", "desc": "Puddles form along the track, slows stack", "mods": {"pierce": 6, "trail": 1, "stack": 1}}
+        ] },
+        { "name": "Corrosive Foam", "tiers": [
+          {"name": "Sour Spit", "desc": "Foam strips 1 layer a second", "mods": {"dps": 1}},
+          {"name": "Acid Bite", "desc": "Wet bubbles take 25% more", "mods": {"wet": 0.1}},
+          {"name": "Burning Foam", "desc": "Foam strips more than 1 layer a second", "mods": {"pierce": 2, "dps": 0.25}},
+          {"name": "Etch", "desc": "Wet bubbles take 40% more", "mods": {"wet": 0.15}},
+          {"name": "Dissolve", "desc": "Menders cannot regrow in foam", "mods": {"noRegrow": 1}},
+          {"name": "Acid Rain", "desc": "Acid rains over the whole range", "mods": {"pierce": 15, "acidRain": 1.25}}
+        ] },
+        { "name": "Flood Puddles", "tiers": [
+          {"name": "Big Spit", "desc": "2 puddles per spit", "mods": {"puddles": 1}},
+          {"name": "Overflow", "desc": "Puddles merge, 20% bigger", "mods": {"radius": 0.2}},
+          {"name": "Splash Zone", "desc": "3 puddles per spit", "mods": {"puddles": 1, "pierce": 2}},
+          {"name": "Quick Spit", "desc": "Spits 50% faster", "mods": {"rate": 0.5}},
+          {"name": "Tidal", "desc": "Puddles slowly spread", "mods": {"grow": 1}},
+          {"name": "Flood", "desc": "A river of foam covers the track in range", "mods": {"pierce": 14, "flood": 1}}
+        ] }
+      ] },
+    {"id": "firefly", "late": [9000, 30000, 110000], "lateBoost": [1.3, 1.7, 3.0], "name": "Firefly", "cost": 800, "footprint": 42, "range": 240, "minRange": 0, "cooldown": 0, "pops": 1.5, "base": {"burns": 3, "beams": 1, "rampMax": 3, "light": 1},
+      "about": "A steady beam that grows stronger the longer it stays on one bubble, which makes it the answer to tough single targets. It also lights its range at night.",
+      "shot": "Nothing is thrown. A beam of light joins it to a bubble and strips layers for as long as it stays there. Over about three seconds on the same bubble the beam ramps up. Moving to a new bubble starts the ramp again.",
+      "paths": [
+        { "name": "Focus", "tiers": [
+          {"name": "Brighter Glow", "desc": "1 more layer a second", "mods": {"pops": 1}},
+          {"name": "Lens", "desc": "Ramps up faster", "mods": {"rampSpeed": 0.6}},
+          {"name": "Pinpoint", "desc": "Ramps to 4 times", "mods": {"rampMax": 1}},
+          {"name": "Hold Fast", "desc": "Keeps its ramp after a kill", "mods": {"hold": 1}},
+          {"name": "Laser Focus", "desc": "6 more layers a second", "mods": {"pops": 6}},
+          {"name": "Solar Core", "desc": "8 more layers a second, ramps to 10x, pierces", "mods": {"rampMax": 6, "through": 1, "pops": 8}}
+        ] },
+        { "name": "Multi-beam", "tiers": [
+          {"name": "Second Spark", "desc": "2 beams", "mods": {"beams": 1}},
+          {"name": "Three Lights", "desc": "3 beams", "mods": {"beams": 1}},
+          {"name": "Wide Glow", "desc": "20% more range", "mods": {"range": 0.2}},
+          {"name": "Fanned", "desc": "5 beams", "mods": {"beams": 2}},
+          {"name": "Constellation", "desc": "3 more layers a second per beam", "mods": {"pops": 3}},
+          {"name": "Aurora", "desc": "Beams 12 bubbles at once, 6 more layers each", "mods": {"beams": 7, "pops": 6}}
+        ] },
+        { "name": "Heatwave", "tiers": [
+          {"name": "Warm Light", "desc": "Burns 1 layer a second for 3 s", "mods": {"burn": 1, "burnTime": 3}},
+          {"name": "Hot", "desc": "Burns 2 layers a second", "mods": {"burn": 1}},
+          {"name": "Spread Fire", "desc": "Burn jumps to nearby bubbles", "mods": {"spread": 70}},
+          {"name": "Scorch", "desc": "Burns 4 layers a second for 5 s", "mods": {"burn": 2, "burnTime": 2}},
+          {"name": "Wildfire", "desc": "Burn jumps much further, 1 more beam", "mods": {"spread": 60, "beams": 1}},
+          {"name": "Heat Haze", "desc": "Keeps 11 bubbles alight nearby, no aiming", "mods": {"aura": 1, "burns": 8}}
+        ] }
+      ] },
+    {"id": "dragonfly", "late": [2500, 7500, 28000], "lateBoost": [1.1, 1.15, 1.25], "name": "Dragonfly", "cost": 450, "footprint": 42, "range": 200, "minRange": 0, "cooldown": 2.0, "pops": 0, "base": {"pierce": 9, "slow": 0.25, "slowTime": 1.6, "pulses": 1},
+      "about": "Crowd control. It slows everything around it so your other bugs get more time.",
+      "shot": "Nothing is aimed. Every couple of seconds its wings send a ring of cold wind out from its body, catching the bubbles in range all at once, up to its pierce. The ring only slows until it is upgraded.",
+      "paths": [
+        { "name": "Deep Chill", "tiers": [
+          {"name": "Cool Breeze", "desc": "Slows 35%", "mods": {"slow": 0.1}},
+          {"name": "Frost Wings", "desc": "Slows 45%, lasts longer", "mods": {"slow": 0.1, "slowTime": 0.8}},
+          {"name": "Winter", "desc": "Slows 55%", "mods": {"slow": 0.1, "pierce": 3}},
+          {"name": "Deep Freeze", "desc": "Freezes for half a second", "mods": {"freeze": 0.5}},
+          {"name": "Glacier", "desc": "Slows 65%, freezes 0.8 s", "mods": {"slow": 0.1, "freeze": 0.3, "pierce": 3}},
+          {"name": "Absolute Zero", "desc": "Every 4th pulse freezes for 2.5 s", "mods": {"deepFreeze": 2.5}}
+        ] },
+        { "name": "Gale", "tiers": [
+          {"name": "Gust", "desc": "Pushes bubbles back", "mods": {"push": 20}},
+          {"name": "Strong Gust", "desc": "Pushes twice as far", "mods": {"push": 20}},
+          {"name": "Gale Force", "desc": "Pushes much further", "mods": {"push": 30, "pierce": 2}},
+          {"name": "Skimmer Stopper", "desc": "Skimmers cannot blink in range", "mods": {"antiBlink": 1}},
+          {"name": "Hurricane", "desc": "Pushes further, 20% more range", "mods": {"pierce": 4, "push": 30, "range": 0.2}},
+          {"name": "Storm Front", "desc": "Constant wind drives bubbles backward", "mods": {"pierce": 14, "wind": 1}}
+        ] },
+        { "name": "Whirlwind Pulse", "tiers": [
+          {"name": "Faster Pulse", "desc": "Pulses a third more often", "mods": {"rate": 0.333}},
+          {"name": "Wide Pulse", "desc": "25% bigger pulse", "mods": {"pierce": 2, "range": 0.25}},
+          {"name": "Twin Pulse", "desc": "2 pulses each time", "mods": {"pulses": 1}},
+          {"name": "Spiral", "desc": "Pulses wear layers off", "mods": {"pops": 0.4}},
+          {"name": "Cyclone", "desc": "Bigger pulses", "mods": {"pierce": 4, "range": 0.2}},
+          {"name": "Eye of the Storm", "desc": "Spinning pulse drags bubbles to the centre and cuts deeper", "mods": {"pierce": 8, "spin": 1, "pops": 0.6}}
+        ] }
+      ] },
+    {"id": "mosquito", "late": [10000, 32000, 120000], "lateBoost": [1.15, 1.35, 1.75], "name": "Mosquito", "cost": 1000, "footprint": 36, "range": 520, "minRange": 0, "cooldown": 1.35, "pops": 4, "base": {"shots": 1, "pierce": 1, "nightSight": 1},
+      "about": "A sniper with a very long reach that sees in the dark. It is slow to fire, but each shot takes several layers.",
+      "shot": "Its needle strikes almost at once, so nothing outruns it. Pierce carries the same strike into the bubbles packed around the one it hit.",
+      "paths": [
+        { "name": "Eagle Eye", "tiers": [
+          {"name": "Long Needle", "desc": "20% more range", "mods": {"range": 0.2}},
+          {"name": "Scope", "desc": "30% more range", "mods": {"range": 0.3}},
+          {"name": "Aim True", "desc": "1 more layer, pierces 2", "mods": {"pops": 1, "pierce": 1}},
+          {"name": "Hawk Sight", "desc": "50% more range, fires 50% faster", "mods": {"range": 0.5, "rate": 0.5}},
+          {"name": "Spotter", "desc": "Target takes 10% more, pierces 2 more", "mods": {"mark": 0.1, "pierce": 2}},
+          {"name": "Sniper Nest", "desc": "Whole map, 15 layers, pierces 10, fires twice as fast", "mods": {"range": 9, "pops": 10, "pierce": 6, "rate": 1.2}}
+        ] },
+        { "name": "Heavy", "tiers": [
+          {"name": "Fat Needle", "desc": "2 more layers, pierces 2", "mods": {"pops": 2, "pierce": 1}},
+          {"name": "Heavy Hit", "desc": "Stuns briefly, pierces 3", "mods": {"stun": 0.5, "pierce": 1}},
+          {"name": "Boss Bane", "desc": "Double damage to bosses, pierces 4", "mods": {"bossBane": 1, "pierce": 1}},
+          {"name": "Armour Piercer", "desc": "Ignores Gloop slowing", "mods": {"antiGloop": 1}},
+          {"name": "Titan Needle", "desc": "6 more layers, pierces 6, fires faster", "mods": {"pops": 6, "pierce": 2, "rate": 0.25}},
+          {"name": "Harpoon", "desc": "16 layers, pierces 10, pins, fires twice as fast", "mods": {"pops": 4, "stun": 1.5, "pierce": 4, "rate": 1.25}}
+        ] },
+        { "name": "Marksman", "tiers": [
+          {"name": "Hunter", "desc": "Mender priority targeting", "mods": {"menderMode": 1}},
+          {"name": "Quick Draw", "desc": "Fires 50% faster", "mods": {"rate": 0.5}},
+          {"name": "Mender Hunter", "desc": "Triple layers off Menders", "mods": {"menderHunter": 1}},
+          {"name": "Priority Mark", "desc": "Mark: 25% more from all. Pierces 5", "mods": {"mark": 0.25, "pierce": 4}},
+          {"name": "Double Tap", "desc": "2 shots, fires twice as fast", "mods": {"shots": 1, "rate": 1}},
+          {"name": "Execution", "desc": "Pops all of 2 layers or less, 3 more shots, 8 more layers", "mods": {"execute": 2, "shots": 3, "pops": 8}}
+        ] }
+      ] },
+    {"id": "cricket", "late": [3500, 11000, 45000], "lateBoost": [1.1, 1.15, 1.25], "name": "Cricket", "cost": 500, "footprint": 42, "range": 200, "minRange": 0, "cooldown": 1.8, "pops": 0, "base": {"buffRate": 0.05},
+      "about": "It never pops anything. It makes the bugs around it better, and can earn extra coins.",
+      "shot": "Nothing is fired. Its song works all the time on every bug inside its range, and the notes are just for show. With several Crickets the strongest bonus counts in full and the others add a quarter. Extra coins from Serenade count for every pop in the yard.",
+      "paths": [
+        { "name": "Chorus", "tiers": [
+          {"name": "Hum", "desc": "Nearby bugs attack 20% faster", "mods": {"buffRate": 0.15}},
+          {"name": "Harmony", "desc": "30% faster", "mods": {"buffRate": 0.1}},
+          {"name": "Chorus Line", "desc": "40% faster", "mods": {"buffRate": 0.1}},
+          {"name": "Crescendo", "desc": "50% faster", "mods": {"buffRate": 0.1}},
+          {"name": "Symphony", "desc": "70% faster", "mods": {"buffRate": 0.2}},
+          {"name": "Orchestra", "desc": "110% faster, free extra shot every 5th attack", "mods": {"buffRate": 0.4, "echo": 1}}
+        ] },
+        { "name": "Resonance", "tiers": [
+          {"name": "Echo", "desc": "Nearby bugs get 8% more range", "mods": {"buffRange": 0.08}},
+          {"name": "Deep Echo", "desc": "12% more range", "mods": {"buffRange": 0.04}},
+          {"name": "Amplify", "desc": "16% more range", "mods": {"buffRange": 0.04}},
+          {"name": "Reverb", "desc": "20% range and faster shots", "mods": {"buffRange": 0.04, "buffShot": 0.2}},
+          {"name": "Resonance", "desc": "25% more range", "mods": {"buffRange": 0.05}},
+          {"name": "Sound Barrier", "desc": "40% range, 3 extra pierce", "mods": {"buffRange": 0.15, "buffPierce": 3}}
+        ] },
+        { "name": "Serenade", "tiers": [
+          {"name": "Coin Song", "desc": "Pops pay 5% more", "mods": {"income": 0.05}},
+          {"name": "Tip Jar", "desc": "Pops pay 8% more", "mods": {"income": 0.03}},
+          {"name": "Ballad", "desc": "Pops pay 12% more", "mods": {"income": 0.04}},
+          {"name": "Encore", "desc": "Bonus coins at the end of a round", "mods": {"encore": 60}},
+          {"name": "Platinum", "desc": "Pops pay 16% more", "mods": {"income": 0.04}},
+          {"name": "Golden Concert", "desc": "Each round pays 250 coins per bug in range", "mods": {"golden": 250}}
+        ] }
+      ] },
+    {"id": "mantis", "late": [8500, 27000, 105000], "lateBoost": [1.15, 1.35, 1.75], "name": "Praying Mantis", "cost": 850, "footprint": 48, "range": 150, "minRange": 0, "cooldown": 1.25, "pops": 2, "base": {"pierce": 6, "sweeps": 1},
+      "about": "A short range fighter for a bend in the track, where it can cut many bubbles at once.",
+      "shot": "Sweeps its scythes through a half circle in front of it, cutting the bubbles there all at once, up to its pierce, the furthest along first. Upgrades add blades that circle it all the time, a wider sweep, or a wind that drags bubbles back.",
+      "paths": [
+        { "name": "Orbit Blades", "tiers": [
+          {"name": "Spinning Blade", "desc": "1 blade orbits", "mods": {"blades": 1}},
+          {"name": "Two Blades", "desc": "2 blades", "mods": {"blades": 1}},
+          {"name": "Faster Orbit", "desc": "Blades spin 40% faster", "mods": {"bladeSpeed": 0.4}},
+          {"name": "Four Blades", "desc": "4 blades", "mods": {"blades": 2}},
+          {"name": "Whirl Dance", "desc": "Blades strip 1 more layer", "mods": {"bladePops": 1, "pierce": 2}},
+          {"name": "Blade Storm", "desc": "6 blades that cut deeper", "mods": {"blades": 2, "bladePops": 1}}
+        ] },
+        { "name": "Wide Sweep", "tiers": [
+          {"name": "Longer Arms", "desc": "20% more reach", "mods": {"pierce": 1, "range": 0.2}},
+          {"name": "Wide Arc", "desc": "Sweeps a full circle", "mods": {"pierce": 1, "fullCircle": 1}},
+          {"name": "Double Sweep", "desc": "2 sweeps per attack", "mods": {"sweeps": 1}},
+          {"name": "Reach", "desc": "40% more reach", "mods": {"pierce": 1, "range": 0.4}},
+          {"name": "Scythe", "desc": "Strips 2 more layers", "mods": {"pierce": 1, "pops": 2}},
+          {"name": "Reaper's Circle", "desc": "Giant sweep that also slows", "mods": {"pierce": 11, "range": 0.3, "sweepSlow": 0.35, "pops": 1}}
+        ] },
+        { "name": "Tornado", "tiers": [
+          {"name": "Draft", "desc": "Pulls bubbles back a little", "mods": {"pull": 10}},
+          {"name": "Swirl", "desc": "Stronger pull", "mods": {"pull": 10}},
+          {"name": "Tornado Arms", "desc": "Stronger pull, 1 more layer", "mods": {"pull": 6, "pops": 1}},
+          {"name": "Vortex", "desc": "Stronger pull, more reach", "mods": {"pull": 14, "range": 0.2, "pierce": 2}},
+          {"name": "Maelstrom", "desc": "Even stronger pull", "mods": {"pull": 15}},
+          {"name": "Eye of Green", "desc": "Drags each bubble to the centre, holds it and cuts much deeper", "mods": {"hold": 1.5, "pops": 7}}
+        ] }
+      ] },
+    {"id": "snail", "late": [1500, 4500, 20000], "lateBoost": [1.1, 1.15, 1.25], "name": "Snail", "cost": 250, "footprint": 42, "range": 170, "minRange": 0, "cooldown": 3.2, "pops": 0, "base": {"pierce": 5, "blob": 62, "duration": 5, "slow": 0.3, "nightSight": 1},
+      "about": "A cheap slow. Its slime holds the crowd where your other bugs can reach it. It can aim in the dark.",
+      "shot": "Lobs slime onto the track ahead of the crowd. The patch stays a few seconds and slows the bubbles in it. It pops nothing unless you take the Bog path.",
+      "paths": [
+        { "name": "Sticky", "tiers": [
+          {"name": "Gooey", "desc": "Slows 40%", "mods": {"slow": 0.1}},
+          {"name": "Tacky", "desc": "Slime lasts 50% longer", "mods": {"lasts": 0.5}},
+          {"name": "Tar", "desc": "Slows 50%", "mods": {"slow": 0.1}},
+          {"name": "Glue Trap", "desc": "Stops bubbles briefly on entry", "mods": {"entryStop": 0.5}},
+          {"name": "Cement", "desc": "Slows 60%", "mods": {"slow": 0.1}},
+          {"name": "Superglue", "desc": "Sticks each bubble for 3 s the first time", "mods": {"glue": 3}}
+        ] },
+        { "name": "Sinkhole", "tiers": [
+          {"name": "Pit", "desc": "Pulls bubbles to the centre", "mods": {"pullIn": 45}},
+          {"name": "Deepening", "desc": "Stronger pull", "mods": {"pullIn": 30}},
+          {"name": "Sink", "desc": "Traps bubbles for 1 s", "mods": {"trap": 1}},
+          {"name": "Quicksand", "desc": "Traps 1.5 s, then slows", "mods": {"trap": 0.5, "trapSlow": 0.4}},
+          {"name": "Abyss", "desc": "30% bigger patch", "mods": {"radius": 0.3}},
+          {"name": "Bottomless", "desc": "Sends a bubble, but not a boss, 40% back down the track", "mods": {"sendBack": 0.4}}
+        ] },
+        { "name": "Bog", "tiers": [
+          {"name": "Mud", "desc": "Patch strips 1 layer a second", "mods": {"dps": 1}},
+          {"name": "Peat", "desc": "1.5 layers a second", "mods": {"dps": 0.5}},
+          {"name": "Swamp", "desc": "2 layers a second, bigger", "mods": {"pierce": 2, "dps": 0.5, "radius": 0.2}},
+          {"name": "Toxic", "desc": "Poison lasts 1 s after leaving", "mods": {"linger": 1}},
+          {"name": "Mire", "desc": "25% bigger patch", "mods": {"pierce": 3, "radius": 0.25}},
+          {"name": "Poison Bog", "desc": "Patches grow, hit harder and stack", "mods": {"pierce": 2, "bog": 1}}
+        ] }
+      ] },
+    {"id": "lanternbug", "late": [5000, 16000, 65000], "lateBoost": [1.1, 1.25, 1.5], "name": "Lantern Bug", "cost": 600, "footprint": 42, "range": 400, "minRange": 0, "cooldown": 1.5, "pops": 1, "base": {"pierce": 4, "light": 1},
+      "about": "Lights the dark for the whole team: every bug can aim at bubbles inside its range at night.",
+      "shot": "Its lamp flashes and hits several bubbles at the same instant, the furthest along first. Nothing flies, so nothing can dodge it.",
+      "paths": [
+        { "name": "Far Light", "tiers": [
+          {"name": "Bright Wick", "desc": "10% more range", "mods": {"range": 0.1}},
+          {"name": "Clear Glass", "desc": "15% more range", "mods": {"range": 0.15}},
+          {"name": "Tall Lamp", "desc": "20% more range", "mods": {"range": 0.2}},
+          {"name": "Mirror", "desc": "20% more range", "mods": {"range": 0.2}},
+          {"name": "Searchlight", "desc": "30% more range", "mods": {"range": 0.3}},
+          {"name": "Harvest Moon", "desc": "Lights and reaches the whole map", "mods": {"wholeMap": 1}}
+        ]},
+        { "name": "Bright Flash", "tiers": [
+          {"name": "Hot Flame", "desc": "Flashes 20% faster", "mods": {"rate": 0.2}},
+          {"name": "Sharp Light", "desc": "2 layers a flash", "mods": {"pops": 1}},
+          {"name": "Wide Flash", "desc": "Flashes hit 8 bubbles", "mods": {"pierce": 4}},
+          {"name": "Glare", "desc": "3 layers a flash", "mods": {"pops": 1}},
+          {"name": "Sunburst", "desc": "Flashes much faster, hits 15", "mods": {"rate": 0.6, "pierce": 7}},
+          {"name": "Supernova", "desc": "Every 10 s, strips 10 layers from all in range", "mods": {"supernova": 10}}
+        ]},
+        { "name": "Wildfire", "tiers": [
+          {"name": "Kindle", "desc": "Flashed bubbles burn for 3 s and glow", "mods": {"burn": 0.5, "burnTime": 3}},
+          {"name": "Dry Tinder", "desc": "Burns for 5 s", "mods": {"burnTime": 2}},
+          {"name": "Lasting Glow", "desc": "Once burned, glows until popped", "mods": {"lasting": 1}},
+          {"name": "Hot Embers", "desc": "Fire strips twice as fast", "mods": {"burn": 0.5}},
+          {"name": "Ring of Fire", "desc": "Everything in the light catches", "mods": {"ring": 1}},
+          {"name": "Wildfire", "desc": "3 layers a second, spreads, never goes out", "mods": {"burn": 2, "spread": 70, "forever": 1}, "price": 80000}
+        ]}
+      ]},
+    {"id": "assassin", "late": [6000, 20000, 80000], "lateBoost": [1.15, 1.35, 1.75], "name": "Assassin Bug", "cost": 700, "footprint": 42, "range": 230, "minRange": 0, "cooldown": 0.8, "pops": 2, "base": {"wholeMap": 1, "speed": 420, "bleed": 0.5, "stacks": 6, "bleedTime": 4},
+      "about": "A single-target hunter for Wardens and bosses. It goes after the strongest bubble anywhere on the track, so where you place it hardly matters. It is weak against a crowd.",
+      "shot": "It has no shot. It leaves its leaf, runs to the strongest bubble, clings to it and stabs. Each stab opens a wound that bleeds layers every second, and wounds stack. It stays until that bubble is popped, unless a boss or something twice as strong walks in.",
+      "paths": [
+        { "name": "Open Wounds", "tiers": [
+          {"name": "Serrated Beak", "desc": "Each wound bleeds half as much again", "mods": {"bleed": 0.25}},
+          {"name": "Deep Cuts", "desc": "Wounds stack up to 9", "mods": {"stacks": 3}},
+          {"name": "Slow to Clot", "desc": "Wounds stay open 8 s and bleed harder", "mods": {"bleedTime": 4, "bleed": 0.25}},
+          {"name": "Haemorrhage", "desc": "Each wound bleeds 1.5 layers a second", "mods": {"bleed": 0.5}},
+          {"name": "Never Closes", "desc": "Up to 15 wounds, and they never close", "mods": {"stacks": 6, "forever": 1}},
+          {"name": "Exsanguinate", "desc": "Up to 30 wounds, 2.5 layers a second each", "mods": {"stacks": 15, "bleed": 1}}
+        ] },
+        { "name": "Killer Blade", "tiers": [
+          {"name": "Honed Beak", "desc": "Strips 1 more layer a stab", "mods": {"pops": 1}},
+          {"name": "Quick Stabs", "desc": "Stabs 30% faster", "mods": {"rate": 0.3}},
+          {"name": "Twin Scythes", "desc": "1 more layer a stab, and armour counts for half", "mods": {"pops": 1, "armourPierce": 0.5}},
+          {"name": "Executioner", "desc": "2 more layers a stab, double against bosses", "mods": {"pops": 2, "bossMul": 1}},
+          {"name": "Death Mark", "desc": "Its prey takes 25% more from every bug", "mods": {"mark": 0.25}},
+          {"name": "Death Blow", "desc": "8 more layers a stab, and finishes off 30 layers or fewer", "mods": {"pops": 8, "execute": 30}}
+        ] },
+        { "name": "Stalker", "tiers": [
+          {"name": "Long Legs", "desc": "Runs 40% faster", "mods": {"speedMul": 0.4}},
+          {"name": "Night Eyes", "desc": "Hunts in the dark", "mods": {"nightSight": 1}},
+          {"name": "Ambush", "desc": "Its first stab on new prey opens 4 wounds", "mods": {"pounce": 3}},
+          {"name": "Relentless", "desc": "Stabs 40% faster", "mods": {"rate": 0.4}},
+          {"name": "Shadow Leap", "desc": "Leaps to its prey almost at once", "mods": {"speedMul": 3.6}},
+          {"name": "Blood Trail", "desc": "Wounds follow it to the next prey, stabs 50% faster again", "mods": {"carry": 1, "rateX": 0.5}}
+        ] }
+      ] },
+    {
+      "id": "waterstrider", "late": [2500, 7000, 26000], "lateBoost": [1.1, 1.15, 1.25], "name": "Water Strider", "cost": 400, "footprint": 36, "range": 190, "cooldown": 1.5, "pops": 1,
+      "about": "A crowd bug that loves water. It can stand on ponds as well as on the lawn, and on water it reaches further and taps faster. Its ripples strip everything around it a layer at a time.",
+      "shot": "It taps the surface and a ripple runs out from it in every direction. Each bubble the ripple passes is stripped once, up to its pierce. A second ripple strips them again.",
+      "base": {"swims": 1, "pierce": 8, "ripples": 1, "waterRate": 0.25, "waterRange": 0.2},
+      "paths": [
+        {"name": "Big Ripples", "tiers": [
+          {"name": "Wide Taps", "desc": "Ripples run 15% further", "mods": {"range": 0.15}},
+          {"name": "Heavy Step", "desc": "Each ripple reaches 4 more bubbles", "mods": {"pierce": 4}},
+          {"name": "Double Tap", "desc": "Two ripples a tap", "mods": {"ripples": 1}},
+          {"name": "Breakers", "desc": "Strips 1 more layer and reaches 4 more bubbles", "mods": {"pops": 1, "pierce": 4}},
+          {"name": "Flood Tide", "desc": "2 more layers, and ripples run 20% further", "mods": {"pops": 2, "range": 0.2}},
+          {"name": "Tsunami", "desc": "3 more layers; every 4th tap is a great wave that hurls bubbles back", "mods": {"tsunami": 120, "pops": 3, "pierce": 10}}
+        ]},
+        {"name": "Needle Spear", "tiers": [
+          {"name": "Spear Beak", "desc": "Also jabs the strongest bubble in reach for 2 layers", "mods": {"spear": 2}},
+          {"name": "Quick Legs", "desc": "Taps 30% faster", "mods": {"rate": 0.3}},
+          {"name": "Harpoon", "desc": "The jab strips 5 layers", "mods": {"spear": 3}},
+          {"name": "Barbed Harpoon", "desc": "The jab strips 11 layers, and everything is doubled against bosses", "mods": {"spear": 6, "bossMul": 1}},
+          {"name": "Pinning Thrust", "desc": "The jab strips 20 layers and pins its target", "mods": {"spear": 9, "spearStun": 0.6}},
+          {"name": "Leviathan Lance", "desc": "The jab strips 80 layers, and everything is tripled against bosses", "mods": {"spear": 60, "bossMul": 1}}
+        ]},
+        {"name": "Surface Tension", "tiers": [
+          {"name": "Sticky Surface", "desc": "Ripples slow what they pass by 20%", "mods": {"slow": 0.2, "slowTime": 1.2}},
+          {"name": "Pond Skater", "desc": "Does better still on water: 50% faster and 35% further", "mods": {"waterRate": 0.25, "waterRange": 0.15}},
+          {"name": "Moonlit Water", "desc": "Sees in the dark, and ripples slow 30%", "mods": {"nightSight": 1, "slow": 0.1}},
+          {"name": "Backwash", "desc": "Ripples push bubbles back", "mods": {"push": 25}},
+          {"name": "Cold Spring", "desc": "Ripples freeze bubbles for half a second", "mods": {"freeze": 0.5, "slowTime": 0.8}},
+          {"name": "Mirror Pond", "desc": "Soaked bubbles take 30% more from every bug; ripples reach 12 more", "mods": {"mark": 0.3, "slow": 0.15, "pierce": 12}}
+        ]}
+      ]
+    },
+    {"id": "weevil", "late": [4500, 14000, 55000], "lateBoost": [1.1, 1.25, 1.5], "name": "Weevil", "cost": 550, "footprint": 42, "range": 190, "minRange": 0, "cooldown": 0.8, "pops": 3, "unlockPops": 20000, "base": {},
+      "about": "The armour specialist. A Warden's plates count for nothing against it.",
+      "shot": "One jab of its long snout, landing at once. It ignores a Warden's armour completely and half of a boss's.",
+      "paths": [
+        { "name": "Drill", "tiers": [
+          {"name": "Sharp Snout", "desc": "1 more layer a jab", "mods": {"pops": 1}},
+          {"name": "Steady Hand", "desc": "Each jab in a row on one bubble adds half a layer, up to 3", "mods": {"rampStep": 0.5, "rampCap": 3}},
+          {"name": "Hardened Tip", "desc": "1 more layer a jab", "mods": {"pops": 1}},
+          {"name": "Deep Bore", "desc": "The ramp adds a full layer a jab, up to 6, and holds 1 s after a pop", "mods": {"rampStep": 0.5, "rampCap": 3, "rampKeep": 1}},
+          {"name": "Diamond Tip", "desc": "2 more layers a jab", "mods": {"pops": 2}},
+          {"name": "Core Drill", "desc": "The ramp never stops, and double against bosses", "mods": {"rampCap": 999, "bossMul": 1}}
+        ] },
+        { "name": "Crack", "tiers": [
+          {"name": "Hairline", "desc": "Cracks what it hits for 2 s: every bug's hits count double against armour", "mods": {"crack": 2, "crackPow": 2}},
+          {"name": "Wider Crack", "desc": "Cracks last 3 s", "mods": {"crack": 1}},
+          {"name": "Splinter", "desc": "Armour counts for a third: every bug's hits count triple", "mods": {"crackPow": 1}},
+          {"name": "Spreading Crack", "desc": "The crack jumps to 2 armoured bubbles near it and lasts 4 s", "mods": {"crack": 1, "crackSpread": 2, "crackReach": 120}},
+          {"name": "Shattered Plate", "desc": "A cracked bubble takes full hits from every bug", "mods": {"crackFull": 1}},
+          {"name": "Shatter", "desc": "Cracked bubbles take 50% more from every bug, and cracks spread to all armour within 150", "mods": {"crackBonus": 0.5, "crackSpread": 99, "crackReach": 30}}
+        ] },
+        { "name": "Gnaw", "tiers": [
+          {"name": "Quick Gnaw", "desc": "Jabs 25% faster", "mods": {"rate": 0.25}},
+          {"name": "Sharp Teeth", "desc": "1 more layer a jab", "mods": {"pops": 1}},
+          {"name": "Wood Chipper", "desc": "Jabs 30% faster", "mods": {"rate": 0.3}},
+          {"name": "Twin Jab", "desc": "Each jab also hits the next bubble", "mods": {"twin": 1}},
+          {"name": "Relentless", "desc": "Jabs 40% faster", "mods": {"rate": 0.4}},
+          {"name": "Jackhammer", "desc": "About 8 jabs a second, 1 layer less each", "mods": {"rateX": 2.4, "pops": -1}}
+        ] }
+      ] },
+    {"id": "tumblebug", "late": [5000, 15000, 60000], "lateBoost": [1.1, 1.25, 1.5], "name": "Tumblebug", "cost": 550, "footprint": 42, "range": 200, "minRange": 0, "cooldown": 3.5, "pops": 2, "unlockPops": 75000, "base": {"pierce": 10, "balls": 1, "size": 0, "roll": 500},
+      "about": "Crowd damage that meets the bubbles head on. It is best beside a long stretch of track.",
+      "shot": "Lobs a ball of mud onto the track just ahead of the lead bubble. The ball rolls back along the track against the crowd, popping each bubble it meets until it reaches its limit or runs out of roll.",
+      "paths": [
+        { "name": "Bigger Ball", "tiers": [
+          {"name": "Packed Mud", "desc": "25% bigger ball", "mods": {"size": 0.25}},
+          {"name": "Heavy", "desc": "1 more layer", "mods": {"pops": 1}},
+          {"name": "Boulder", "desc": "30% bigger ball, hits 16 bubbles", "mods": {"size": 0.3, "pierce": 6}},
+          {"name": "Rolling Thunder", "desc": "Hits 24 bubbles and shoves each one back 60", "mods": {"pierce": 8, "shove": 60}},
+          {"name": "Meteor", "desc": "2 more layers", "mods": {"pops": 2}},
+          {"name": "Avalanche", "desc": "Rolls to the start of the track, growing with every bubble", "mods": {"avalanche": 1}}
+        ] },
+        { "name": "Rolling Stock", "tiers": [
+          {"name": "Quick Roll", "desc": "20% shorter wait", "mods": {"rate": 0.25}},
+          {"name": "Twin Balls", "desc": "A second ball follows the first", "mods": {"balls": 1}},
+          {"name": "Faster Hands", "desc": "25% shorter wait", "mods": {"rate": 0.33}},
+          {"name": "Triple", "desc": "A third ball", "mods": {"balls": 1}},
+          {"name": "Production Line", "desc": "30% shorter wait", "mods": {"rate": 0.43}},
+          {"name": "Stampede", "desc": "Each ball splits in three halfway along, or sooner in a thick crowd", "mods": {"split": 1}}
+        ] },
+        { "name": "Dirty Work", "tiers": [
+          {"name": "Sticky Mud", "desc": "Bubbles it hits are slowed 25% for 2 s", "mods": {"slow": 0.25, "slowTime": 2}},
+          {"name": "Marked Mud", "desc": "Bubbles it hits take 10% more from every bug for 3 s", "mods": {"mark": 0.1, "markTime": 3}},
+          {"name": "Mud Trail", "desc": "The ball leaves a strip that slows 30% for 4 s", "mods": {"trail": 0.3, "trailTime": 4}},
+          {"name": "Clog", "desc": "The strip lasts 8 s and slows 40%", "mods": {"trail": 0.1, "trailTime": 4}},
+          {"name": "Compost", "desc": "Layers the ball pops pay 50% more coins", "mods": {"compost": 0.5}},
+          {"name": "Dung Heap", "desc": "The ball ends in a mound: slows 60%, strips a layer a second", "mods": {"mound": 1}}
+        ] }
+      ] },
+    {"id": "atlasmoth", "late": [8000, 25000, 100000], "lateBoost": [1.15, 1.35, 1.75], "name": "Atlas Moth", "cost": 800, "footprint": 46, "range": 230, "minRange": 0, "cooldown": 1.0, "pops": 2, "unlockPops": 200000, "base": {"jumps": 5, "jumpReach": 110, "glow": 1.5, "lightRate": 0.25},
+      "about": "Chains through packed bubbles, and makes whatever it touches glow so other bugs can see it at night.",
+      "shot": "A bolt of static strikes the lead bubble at once, then jumps to the nearest bubble, and on again. Bubbles that are spread out break the chain.",
+      "paths": [
+        { "name": "Static", "tiers": [
+          {"name": "Longer Arc", "desc": "The arc jumps 1 more time", "mods": {"jumps": 1}},
+          {"name": "Reaching Arc", "desc": "Jumps reach 25% further", "mods": {"jumpWide": 0.25}},
+          {"name": "Storm Wings", "desc": "2 more jumps, half a layer more an arc", "mods": {"jumps": 2, "pops": 0.5}},
+          {"name": "Forked", "desc": "The arc forks into two at every jump", "mods": {"fork": 1}},
+          {"name": "Static Cloud", "desc": "2 more jumps, half a layer more an arc", "mods": {"jumps": 2, "pops": 0.5}},
+          {"name": "Thunderhead", "desc": "Jumps to as many as 30 bubbles, each hit 10% harder than the last", "mods": {"jumps": 999, "jumpRamp": 0.1}}
+        ] },
+        { "name": "Shock", "tiers": [
+          {"name": "Tingle", "desc": "Arcs slow bubbles 20% for 1.5 s", "mods": {"slow": 0.2, "slowTime": 1.5}},
+          {"name": "Jolt", "desc": "Bubbles it hits are stunned for 0.2 s", "mods": {"stun": 0.2}},
+          {"name": "Static Cling", "desc": "Stuns last 0.4 s", "mods": {"stun": 0.2}},
+          {"name": "Overload", "desc": "Stuns last 0.6 s", "mods": {"stun": 0.2}},
+          {"name": "Paralysing Arc", "desc": "Stuns last 0.8 s", "mods": {"stun": 0.2}},
+          {"name": "Thunderclap", "desc": "Every 5th arc stuns for 2 s; arcs strip 3 more layers", "mods": {"clap": 2, "pops": 3}}
+        ] },
+        { "name": "Moonglow", "tiers": [
+          {"name": "Glowing Dust", "desc": "Bubbles it hits glow for 3 s", "mods": {"glow": 1.5}},
+          {"name": "Soft Light", "desc": "The moth gives off light, 100 around it", "mods": {"lamp": 100}},
+          {"name": "Lantern Link", "desc": "40% faster while in any light", "mods": {"lightRate": 0.4}},
+          {"name": "Moon Dust", "desc": "Glowing bubbles take 15% more from every bug", "mods": {"glowMark": 0.15}},
+          {"name": "Bright Wings", "desc": "Its light reaches 200", "mods": {"lamp": 100}},
+          {"name": "Eclipse Breaker", "desc": "Light never fades, sees in the dark, strips 4 more layers", "mods": {"eclipseProof": 1, "lamp": 30, "nightSight": 1, "pops": 4}}
+        ] }
+      ] },
+    {"id": "gardenspider", "late": [2500, 7500, 28000], "lateBoost": [1.1, 1.15, 1.25], "name": "Garden Spider", "cost": 450, "footprint": 42, "range": 220, "minRange": 0, "cooldown": 0.8, "pops": 2, "unlockPops": 500000, "base": {"webs": 3, "catch": 12, "hold": 2, "webWidth": 70, "webEvery": 4},
+      "about": "Stops bubbles in their tracks, then bites them while they are stuck.",
+      "shot": "Spins webs across the track where bubbles are still coming. A web holds what walks into it and tears once it is full. The spider bites only held bubbles. Bosses walk straight through, and a Warden takes up three places and is held half as long.",
+      "paths": [
+        { "name": "Strong Silk", "tiers": [
+          {"name": "Tough Strands", "desc": "Webs hold 0.5 s longer", "mods": {"hold": 0.5}},
+          {"name": "Thick Web", "desc": "A web catches 4 more bubbles", "mods": {"catch": 4}},
+          {"name": "Sticky", "desc": "Webs hold 0.5 s longer again", "mods": {"hold": 0.5}},
+          {"name": "Dewdrops", "desc": "Held bubbles take 15% more from every bug", "mods": {"dew": 0.15}},
+          {"name": "Steel Silk", "desc": "Holds 0.5 s longer, catches 8 more", "mods": {"hold": 0.5, "catch": 8}},
+          {"name": "Cocoon", "desc": "A bubble's first catch holds it 6 s (a Warden 3 s)", "mods": {"cocoon": 6}}
+        ] },
+        { "name": "Venom Bite", "tiers": [
+          {"name": "Fangs", "desc": "Bites 50% faster", "mods": {"rate": 0.5}},
+          {"name": "Neurotoxin", "desc": "Bites strip 1 more layer", "mods": {"pops": 1}},
+          {"name": "Paralysis", "desc": "A bitten bubble is held 1 s longer", "mods": {"paralyse": 1}},
+          {"name": "Quick Fangs", "desc": "Bites 25% faster again", "mods": {"rateX": 0.25}},
+          {"name": "Widow", "desc": "Bites strip 2 more layers", "mods": {"pops": 2}},
+          {"name": "Black Widow", "desc": "Every bite lands on every held bubble, 1 more layer", "mods": {"biteAll": 1, "pops": 1}}
+        ] },
+        { "name": "Wide Web", "tiers": [
+          {"name": "Quick Spinner", "desc": "A new web every 3 s", "mods": {"webEvery": -1}},
+          {"name": "Wide Web", "desc": "Webs are 30% wider", "mods": {"webWide": 0.3}},
+          {"name": "Fast Silk", "desc": "A new web every 2 s", "mods": {"webEvery": -1}},
+          {"name": "Four Webs", "desc": "Up to 4 webs at once", "mods": {"webs": 1}},
+          {"name": "Mesh", "desc": "50% wider webs, a new web every 1.5 s", "mods": {"webWide": 0.5, "webEvery": -0.5}},
+          {"name": "Parlour", "desc": "Up to 10 webs, laid along all the track in reach", "mods": {"webs": 6, "parlour": 1}}
+        ] }
+      ] },
+    {"id": "ladybird", "late": [2500, 8000, 30000], "lateBoost": [1.1, 1.15, 1.25], "name": "Ladybird", "cost": 450, "footprint": 40, "range": 260, "minRange": 0, "cooldown": 1.3, "pops": 2, "unlockPops": 1200000, "base": {"pierce": 8, "shells": 1, "size": 0.25},
+      "about": "A boomerang thrower that can hit the same crowd twice.",
+      "shot": "Throws its shell out along a line through the lead bubble to the edge of its range, then the shell flies home. It pops what it touches both ways, until it reaches its limit for the throw.",
+      "paths": [
+        { "name": "Heavy Shell", "tiers": [
+          {"name": "Heavier", "desc": "1 more layer a hit", "mods": {"pops": 1}},
+          {"name": "Wide Shell", "desc": "Hits 12 bubbles a throw", "mods": {"pierce": 4}},
+          {"name": "Spotted Wing", "desc": "1 more layer a hit", "mods": {"pops": 1}},
+          {"name": "Big Shell", "desc": "40% bigger shell, hits 20", "mods": {"size": 0.4, "pierce": 8}},
+          {"name": "Lacquer", "desc": "2 more layers a hit", "mods": {"pops": 2}},
+          {"name": "Seven-Spot", "desc": "Throws seven shells in a fan, half as often", "mods": {"shells": 6, "rateX": -0.5}}
+        ] },
+        { "name": "Quick Return", "tiers": [
+          {"name": "Fast Return", "desc": "20% shorter wait", "mods": {"rate": 0.25}},
+          {"name": "Long Throw", "desc": "20% more range", "mods": {"range": 0.2}},
+          {"name": "Light Shell", "desc": "25% shorter wait", "mods": {"rate": 0.33}},
+          {"name": "Ricochet", "desc": "The shell bounces off the last bubble to 2 more before it returns", "mods": {"ricochet": 2}},
+          {"name": "Slingshot", "desc": "30% shorter wait", "mods": {"rate": 0.43}},
+          {"name": "Boomerang Storm", "desc": "Two shells in the air, each bounces 5 times", "mods": {"shells": 1, "ricochet": 3}}
+        ] },
+        { "name": "Warning Colours", "tiers": [
+          {"name": "Red Warning", "desc": "Bubbles it hits take 10% more from every bug for 3 s", "mods": {"mark": 0.1, "markTime": 3}},
+          {"name": "Bold Spots", "desc": "15% more, for 4 s", "mods": {"mark": 0.05, "markTime": 1}},
+          {"name": "Poison Colours", "desc": "20% more", "mods": {"mark": 0.05}},
+          {"name": "Danger Signs", "desc": "A marked Mirage is held solid", "mods": {"solidMark": 1}},
+          {"name": "Hazard Stripe", "desc": "30% more, for 5 s", "mods": {"mark": 0.1, "markTime": 1}},
+          {"name": "Warning Spots", "desc": "50% more for 6 s, and each hit marks 4 more bubbles near", "mods": {"mark": 0.2, "markTime": 1, "markSpread": 4}}
+        ] }
+      ] },
+    {"id": "stinkbug", "late": [3500, 11000, 42000], "lateBoost": [1.1, 1.15, 1.25], "name": "Stink Bug", "cost": 500, "footprint": 42, "range": 210, "minRange": 0, "cooldown": 3.0, "pops": 0, "unlockPops": 2800000, "base": {"pierce": 5, "puddles": 1, "blob": 58, "duration": 5, "dps": 1, "slow": 0.1, "nightSight": 1},
+      "about": "Rots the crowd where it stands. Its cloud eats layers, stops Menders mending and, with upgrades, strips the armour off Wardens and bosses.",
+      "shot": "Lobs a stink bomb onto the track just ahead of the crowd (it can smell bubbles in the dark). It bursts into a cloud that lasts a few seconds. Bubbles inside lose layers every second and slow a little. A cloud only rots so many bubbles at once, but it slows any number.",
+      "paths": [
+        { "name": "Rot", "tiers": [
+          {"name": "Sour Smell", "desc": "Clouds strip 1 more layer a second", "mods": {"dps": 1}},
+          {"name": "Rank", "desc": "Clouds rot 3 more bubbles at once", "mods": {"pierce": 3}},
+          {"name": "Putrid", "desc": "Clouds strip 1.5 more layers a second", "mods": {"dps": 1.5}},
+          {"name": "Rotting Fog", "desc": "Bubbles keep rotting for 4 s after they leave the cloud", "mods": {"linger": 4}},
+          {"name": "Gangrene", "desc": "3 more layers a second, 3 more bubbles", "mods": {"dps": 3, "pierce": 3}},
+          {"name": "Plague Cloud", "desc": "6 more layers a second, 8 more bubbles, rot lasts 4 s longer", "mods": {"dps": 6, "pierce": 8, "linger": 4}}
+        ] },
+        { "name": "Fumes", "tiers": [
+          {"name": "Thick Air", "desc": "25% bigger clouds", "mods": {"radius": 0.25, "pierce": 1}},
+          {"name": "Lingering Stench", "desc": "Clouds last 50% longer", "mods": {"lasts": 0.5}},
+          {"name": "Twin Clouds", "desc": "2 clouds a throw", "mods": {"puddles": 1}},
+          {"name": "Heavy Fumes", "desc": "Clouds slow bubbles 25% more and are 25% bigger", "mods": {"slow": 0.15, "radius": 0.25}},
+          {"name": "Drifting Haze", "desc": "Clouds slowly spread", "mods": {"grow": 1}},
+          {"name": "Miasma", "desc": "Every third throw covers all the track in reach", "mods": {"flood": 1, "pierce": 6}}
+        ] },
+        { "name": "Spoil", "tiers": [
+          {"name": "Foul Air", "desc": "Bubbles in a cloud take 10% more from every bug", "mods": {"wet": 0.1}},
+          {"name": "Rancid", "desc": "A Mirage in a cloud cannot turn hazy", "mods": {"solid": 1}},
+          {"name": "Spoiled", "desc": "Menders cannot mend in a cloud, nor anything inside it regrow", "mods": {"noRegrow": 1}},
+          {"name": "Solvent Fumes", "desc": "Washes Gloop off every bug in reach", "mods": {"solvent": 1}},
+          {"name": "Wet Rot", "desc": "Bubbles in a cloud take 25% more", "mods": {"wet": 0.15}},
+          {"name": "Total Rot", "desc": "40% more, and in a cloud a Warden's or boss's armour counts for half", "mods": {"wet": 0.15, "soften": 0.5}}
+        ] }
+      ] },
+    {"id": "farmant", "late": [3000, 9000, 32000], "lateBoost": [1.1, 1.15, 1.25], "name": "Farming Ant", "cost": 450, "footprint": 42, "range": 190, "minRange": 0, "cooldown": 4.0, "pops": 0, "unlockPops": 6500000, "base": {"farm": 25},
+      "about": "It never pops anything. It herds aphids for coins: a payment at the end of every round, a bonus on the pops of the bugs near it, or interest on your savings.",
+      "shot": "Nothing is fired. At the end of each round it pays out, whatever happens in the yard. With several Farming Ants the strongest of each kind counts in full and the others add a quarter. Honeydew works on every bug inside its range.",
+      "paths": [
+        { "name": "Herd", "tiers": [
+          {"name": "Aphid Pen", "desc": "Pays 25 more coins each round", "mods": {"farm": 25}},
+          {"name": "Big Herd", "desc": "Pays 50 more", "mods": {"farm": 50}},
+          {"name": "Milking Time", "desc": "Pays 100 more", "mods": {"farm": 100}},
+          {"name": "Aphid Ranch", "desc": "Pays 200 more", "mods": {"farm": 200}},
+          {"name": "Aphid Empire", "desc": "Pays 400 more", "mods": {"farm": 400}},
+          {"name": "Golden Aphids", "desc": "Pays 800 more", "mods": {"farm": 800}}
+        ] },
+        { "name": "Honeydew", "tiers": [
+          {"name": "Sweet Drops", "desc": "Pops by bugs in reach pay 4% more", "mods": {"honey": 0.04}},
+          {"name": "Sticky Sweet", "desc": "Pay 8% more", "mods": {"honey": 0.04}},
+          {"name": "Rich Honeydew", "desc": "Pay 14% more", "mods": {"honey": 0.06}},
+          {"name": "Amber", "desc": "Pay 22% more", "mods": {"honey": 0.08}},
+          {"name": "Candied", "desc": "Pay 32% more", "mods": {"honey": 0.1}},
+          {"name": "Liquid Gold", "desc": "Pay 50% more", "mods": {"honey": 0.18}}
+        ] },
+        { "name": "Savings", "tiers": [
+          {"name": "Piggy Bank", "desc": "At the end of a round pays 2% of your coins, up to 100", "mods": {"interest": 0.02, "interestCap": 100}},
+          {"name": "Savings", "desc": "3%, up to 200", "mods": {"interest": 0.01, "interestCap": 100}},
+          {"name": "Compound Interest", "desc": "4%, up to 400", "mods": {"interest": 0.01, "interestCap": 200}},
+          {"name": "Seed Fund", "desc": "5%, up to 800", "mods": {"interest": 0.01, "interestCap": 400}},
+          {"name": "Hive Bank", "desc": "6%, up to 1,500", "mods": {"interest": 0.01, "interestCap": 700}},
+          {"name": "Golden Hoard", "desc": "8%, up to 3,000", "mods": {"interest": 0.02, "interestCap": 1500}}
+        ] }
+      ] },
+    {"id": "whirligig", "late": [3000, 9000, 32000], "lateBoost": [1.1, 1.15, 1.25], "name": "Whirligig Beetle", "cost": 520, "footprint": 40, "range": 175, "minRange": 0, "cooldown": 2.8, "pops": 0, "unlockPops": 15000000, "base": {"swims": 1, "pierce": 5, "puddles": 1, "blob": 54, "duration": 4, "pullIn": 80, "slow": 0.12, "sendEvery": 10, "waterRange": 0.3, "waterRate": 0.3, "waterBlob": 0.3},
+      "about": "Spins the track into a whirlpool that drags bubbles back. It can stand on ponds as well as on the lawn, and on water it reaches further, spins faster and makes bigger whirlpools.",
+      "shot": "Flicks a whirlpool onto the track just ahead of the crowd. Bubbles inside are slowed and pulled back towards its middle until it dies away. It pops nothing until you take the Drowning path.",
+      "paths": [
+        { "name": "Maelstrom", "tiers": [
+          {"name": "Wider Whirl", "desc": "25% bigger whirlpools", "mods": {"radius": 0.25, "pierce": 2}},
+          {"name": "Strong Pull", "desc": "Pulls bubbles back harder", "mods": {"pullIn": 60}},
+          {"name": "Deep Eddy", "desc": "Whirlpools last 50% longer", "mods": {"lasts": 0.5}},
+          {"name": "Great Whirl", "desc": "25% bigger, pulls harder again", "mods": {"radius": 0.25, "pullIn": 80}},
+          {"name": "Vortex", "desc": "Pulls much harder, holds 4 more bubbles", "mods": {"pullIn": 120, "pierce": 4}},
+          {"name": "Maelstrom", "desc": "50% bigger, pulls hardest, holds a bubble 1.5 s when it enters", "mods": {"radius": 0.5, "pullIn": 200, "trap": 1.5, "pierce": 6}}
+        ] },
+        { "name": "Undertow", "tiers": [
+          {"name": "Undercurrent", "desc": "Slows bubbles 20% more", "mods": {"slow": 0.2}},
+          {"name": "Riptide", "desc": "A bubble stops for 0.4 s as it enters", "mods": {"entryStop": 0.4}},
+          {"name": "Drag", "desc": "Slows bubbles 15% more", "mods": {"slow": 0.15}},
+          {"name": "Backwash", "desc": "A bubble is sent back 6% of the track, once every 10 s", "mods": {"sendBack": 0.06}},
+          {"name": "Down Draught", "desc": "Sends back 12%, once every 7 s", "mods": {"sendBack": 0.06, "sendEvery": -3}},
+          {"name": "Abyss", "desc": "Sends back 25%, once every 3 s", "mods": {"sendBack": 0.13, "sendEvery": -4}}
+        ] },
+        { "name": "Drowning", "tiers": [
+          {"name": "Eddy Bite", "desc": "Whirlpools strip 1 layer a second", "mods": {"dps": 1}},
+          {"name": "Churning", "desc": "Whirlpools hurt 3 more bubbles", "mods": {"pierce": 3}},
+          {"name": "Whirling Teeth", "desc": "Strip 1.5 more layers a second", "mods": {"dps": 1.5}},
+          {"name": "Waterlogged", "desc": "Bubbles in a whirlpool take 15% more from every bug", "mods": {"wet": 0.15}},
+          {"name": "Undertow Bite", "desc": "3 more layers a second, 3 more bubbles", "mods": {"dps": 3, "pierce": 3}},
+          {"name": "Drowning Pool", "desc": "7 more layers a second, 8 more bubbles, takes 15% more", "mods": {"dps": 7, "pierce": 8, "wet": 0.15}}
+        ] }
+      ] },
+    {"id": "antlion", "late": [4500, 14000, 55000], "lateBoost": [1.1, 1.25, 1.5], "name": "Antlion", "cost": 600, "footprint": 42, "range": 220, "minRange": 0, "cooldown": 5.0, "pops": 3, "unlockPops": 35000000, "base": {"pits": 2, "pitSize": 36, "pierce": 4, "pitHold": 1, "reload": 9},
+      "about": "A trap bug. It digs sand pits in the track. A pit goes off once when bubbles walk into it, and then needs time to fill in again.",
+      "shot": "Digs a pit on the track where bubbles are still coming. When one walks in, the pit snaps shut on it and the ones around it: they lose layers and are held for a moment. The pit then sits empty until it has refilled. A boss is hurt but barely held.",
+      "paths": [
+        { "name": "Deep Pit", "tiers": [
+          {"name": "Steep Sides", "desc": "A pit strips 2 more layers", "mods": {"pops": 2}},
+          {"name": "Sharp Stakes", "desc": "A pit snaps on 2 more bubbles", "mods": {"pierce": 2}},
+          {"name": "Deeper", "desc": "3 more layers", "mods": {"pops": 3}},
+          {"name": "Sand Blast", "desc": "3 more bubbles caught", "mods": {"pierce": 3}},
+          {"name": "Maw", "desc": "6 more layers", "mods": {"pops": 6}},
+          {"name": "Sarlacc", "desc": "12 more layers, 10 more bubbles, double against a boss", "mods": {"pops": 12, "pierce": 10, "bossMul": 1}}
+        ] },
+        { "name": "Sand Trap", "tiers": [
+          {"name": "Loose Sand", "desc": "Holds what it catches 0.5 s longer", "mods": {"pitHold": 0.5}},
+          {"name": "Quicksand", "desc": "Bubbles that get out are slowed 30% for 3 s", "mods": {"pitSlow": 0.3}},
+          {"name": "Sticky Sand", "desc": "Holds 0.5 s longer", "mods": {"pitHold": 0.5}},
+          {"name": "Wide Mouth", "desc": "30% bigger pits", "mods": {"pitWide": 0.3}},
+          {"name": "Gripping Sand", "desc": "Holds 1 s longer", "mods": {"pitHold": 1}},
+          {"name": "Bottomless", "desc": "Holds 2 s longer, pits 40% bigger, slows 20% more", "mods": {"pitHold": 2, "pitWide": 0.4, "pitSlow": 0.2}}
+        ] },
+        { "name": "Colony", "tiers": [
+          {"name": "Quick Dig", "desc": "Digs and refills 30% faster", "mods": {"rate": 0.3}},
+          {"name": "Second Pit", "desc": "Up to 3 pits", "mods": {"pits": 1}},
+          {"name": "Fast Refill", "desc": "A pit refills 2 s sooner", "mods": {"reload": -2}},
+          {"name": "Pit Colony", "desc": "Up to 5 pits", "mods": {"pits": 2}},
+          {"name": "Instant Refill", "desc": "Refills 3 s sooner, digs 30% faster", "mods": {"reload": -3, "rate": 0.3}},
+          {"name": "Pit Field", "desc": "Up to 11 pits, digs 40% faster", "mods": {"pits": 6, "rate": 0.4}}
+        ] }
+      ] },
+    {"id": "rhinobeetle", "late": [8000, 26000, 100000], "lateBoost": [1.15, 1.35, 1.75], "name": "Rhino Beetle", "cost": 900, "footprint": 50, "range": 150, "minRange": 0, "cooldown": 3.4, "pops": 5, "unlockPops": 80000000, "base": {"pierce": 8, "knock": 80},
+      "about": "A heavy brawler for the heart of the track. A slam hurts everything near it and shoves the crowd back along the track, and its horn is the answer to armour.",
+      "shot": "Rears up and slams the ground. The shock strips layers from the bubbles around it, the furthest along first, and throws them back along the track. Bosses are hurt but barely moved.",
+      "paths": [
+        { "name": "Slam", "tiers": [
+          {"name": "Heavy Hooves", "desc": "2 more layers a slam", "mods": {"pops": 2}},
+          {"name": "Stomp", "desc": "Hits 4 more bubbles", "mods": {"pierce": 4}},
+          {"name": "Quake", "desc": "15% more range, 2 more layers", "mods": {"range": 0.15, "pops": 2}},
+          {"name": "Fault Line", "desc": "Hits 6 more bubbles", "mods": {"pierce": 6}},
+          {"name": "Earthquake", "desc": "6 more layers", "mods": {"pops": 6}},
+          {"name": "Cataclysm", "desc": "10 more layers, 20% more range, hits 10 more", "mods": {"pops": 10, "range": 0.2, "pierce": 10}}
+        ] },
+        { "name": "Shove", "tiers": [
+          {"name": "Shoulder Charge", "desc": "Throws bubbles back 60 further", "mods": {"knock": 60}},
+          {"name": "Bulldoze", "desc": "60 further", "mods": {"knock": 60}},
+          {"name": "Rocky Ground", "desc": "Bubbles hit are slowed 30% for 2 s", "mods": {"slow": 0.3, "slowTime": 2}},
+          {"name": "Stagger", "desc": "Bubbles hit are stopped for 0.4 s", "mods": {"stun": 0.4}},
+          {"name": "Stampede Push", "desc": "150 further", "mods": {"knock": 150}},
+          {"name": "Rewind", "desc": "300 further, and stopped 0.4 s longer", "mods": {"knock": 300, "stun": 0.4}}
+        ] },
+        { "name": "Horn", "tiers": [
+          {"name": "Hard Horn", "desc": "A Warden's plates count for 25% less", "mods": {"armourPierce": 0.25}},
+          {"name": "Sharp Horn", "desc": "50% more layers against a boss", "mods": {"bossMul": 0.5}},
+          {"name": "Cracking Horn", "desc": "Bubbles it hits take 10% more from every bug for 3 s", "mods": {"mark": 0.1, "markTime": 3}},
+          {"name": "Armour Breaker", "desc": "Plates count for 25% less again", "mods": {"armourPierce": 0.25}},
+          {"name": "Rhino Rage", "desc": "Slams 25% faster", "mods": {"rate": 0.25}},
+          {"name": "Titan Horn", "desc": "Plates count for 25% less again, 4 more layers, double against a boss", "mods": {"armourPierce": 0.25, "pops": 4, "bossMul": 1}}
+        ] }
+      ] },
+    {"id": "antnest", "late": [5500, 17000, 65000], "lateBoost": [1.1, 1.25, 1.5], "name": "Ant Nest", "cost": 700, "footprint": 46, "range": 230, "minRange": 0, "cooldown": 0, "pops": 2, "unlockPops": 190000000, "base": {"ants": 2, "antSpeed": 240, "stamina": 6, "rest": 3, "biteGap": 0.6, "nightSight": 1},
+      "about": "A nest that sends out its own ants. They run to the bubbles in reach and gnaw them, then go home to rest. More ants, stronger jaws, or ants that earn.",
+      "shot": "Its ants follow scent trails, so they work in the dark. They leave the nest, run to a bubble in reach and bite it every second or so. After a number of bites an ant tires and goes home to rest, and the next ant takes over. Ants cannot be hurt, and cover the whole reach of the nest.",
+      "paths": [
+        { "name": "Colony", "tiers": [
+          {"name": "More Workers", "desc": "1 more ant", "mods": {"ants": 1}},
+          {"name": "Brood Chamber", "desc": "Ants rest 0.5 s less", "mods": {"rest": -0.5}},
+          {"name": "Big Colony", "desc": "2 more ants", "mods": {"ants": 2}},
+          {"name": "Quick Brood", "desc": "Ants rest 0.75 s less", "mods": {"rest": -0.75}},
+          {"name": "Super Colony", "desc": "3 more ants", "mods": {"ants": 3}},
+          {"name": "Swarm", "desc": "6 more ants, and 0.75 s less rest", "mods": {"ants": 6, "rest": -0.75}}
+        ] },
+        { "name": "Soldiers", "tiers": [
+          {"name": "Strong Jaws", "desc": "1 more layer a bite", "mods": {"pops": 1}},
+          {"name": "Hard Mandibles", "desc": "A Warden's plates count for 25% less", "mods": {"armourPierce": 0.25}},
+          {"name": "Soldier Caste", "desc": "2 more layers a bite", "mods": {"pops": 2}},
+          {"name": "Armour Cutters", "desc": "Plates count for 35% less again", "mods": {"armourPierce": 0.35}},
+          {"name": "Big Soldiers", "desc": "3 more layers, a bite also hits a bubble beside it", "mods": {"pops": 3, "cleave": 1}},
+          {"name": "Army Ants", "desc": "5 more layers, a bite hits 2 more, 50% more against a boss", "mods": {"pops": 5, "cleave": 1, "bossMul": 0.5}}
+        ] },
+        { "name": "Foragers", "tiers": [
+          {"name": "Scouts", "desc": "20% more range", "mods": {"range": 0.2}},
+          {"name": "Fast Feet", "desc": "Ants run faster", "mods": {"antSpeed": 100}},
+          {"name": "Carry Home", "desc": "Bubbles the ants pop pay 10% more", "mods": {"compost": 0.1}},
+          {"name": "Trail Marking", "desc": "An ant makes 4 more bites a trip", "mods": {"stamina": 4}},
+          {"name": "Far Foragers", "desc": "25% more range, pops pay 10% more again", "mods": {"range": 0.25, "compost": 0.1}},
+          {"name": "Harvest Army", "desc": "Pops pay 30% more, ants run faster, 8 more bites a trip", "mods": {"compost": 0.3, "antSpeed": 160, "stamina": 8}}
+        ] }
+      ] }
+  ]
+}

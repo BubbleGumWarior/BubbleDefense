@@ -1,0 +1,32 @@
+{
+  "baseSize": 8,
+  "sizePerRound": 2,
+  "lateFrom": 50,
+  "lateSizePerRound": 2.5,
+  "wardenFrom": 31,
+  "wardenSteps": [
+    {
+      "from": 31,
+      "every": 8
+    },
+    {
+      "from": 51,
+      "every": 4
+    },
+    {
+      "from": 66,
+      "every": 3
+    }
+  ],
+  "wardenBaseLayers": 2,
+  "wardenRoundsPerLayer": 4,
+  "wardenMaxLayers": 20,
+  "layersPerRound": 0.5,
+  "lateLayersFrom": 40,
+  "lateLayersPerRound": 3.0,
+  "specials": [
+    { "kind": "skimmer", "from": 22, "every": 12, "at": 2 },
+    { "kind": "gloop", "from": 27, "every": 15, "at": 7 },
+    { "kind": "mender", "from": 37, "every": 18, "at": 10, "layersMul": 0.5 }
+  ]
+}

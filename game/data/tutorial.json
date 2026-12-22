@@ -1,0 +1,68 @@
+{
+  "steps": [
+    { "type": "popup", "title": "Welcome to the garden!", "button": "Show me",
+      "body": "Bubbles are drifting in along the dirt path. Your bugs pop them. Stop them before they float out the far end." },
+
+    { "type": "popup", "title": "Lives and coins", "highlight": "stats",
+      "body": "A bubble that escapes costs you lives. Every pop pays coins, and coins buy more bugs. Pops counts every skin you have burst." },
+
+    { "type": "popup", "title": "Meet the Bee", "art": "bee", "coins": 200,
+      "body": "Cheap and reliable: it stings one bubble at a time. Here are 200 coins, just enough for one." },
+
+    { "type": "place", "bug": "bee", "spot": [660, 390],
+      "hint": "Drag the Bee from the shop onto the glowing circle." },
+
+    { "type": "popup", "title": "Nicely done",
+      "body": "A bug only pops what comes inside its range. Bugs cannot stand on the path, the pond, rocks or trees. Tap a placed bug any time to see its range." },
+
+    { "type": "popup", "title": "Drifters", "art": "drifter",
+      "body": "The plain bubble. One sting pops it and pays 1 coin. Send the first round when you are ready." },
+
+    { "type": "round", "bubbles": "D1 D1 D1 D1 D1 D1", "gap": 1.1,
+      "hint": "Tap Send round 1.",
+      "running": "Your Bee stings anything inside its range." },
+
+    { "type": "popup", "title": "Skins inside skins", "art": "layers",
+      "body": "Bigger bubbles have layers, and each pop strips one. The colour shows how many are left: blue 1, green 2, yellow 3, orange 4, violet 5. More layers also means faster. One that escapes costs a life for every layer still in it." },
+
+    { "type": "round", "bubbles": "D1 D2 D2 D3 D2 D3 D1 D3", "gap": 1.1,
+      "hint": "Tap Send round 2.",
+      "running": "Watch the colours step down as they pop." },
+
+    { "type": "popup", "title": "Froth", "art": "froth",
+      "body": "Three dots mean three bubbles are hiding inside. Pop its outer skin and a Froth splits into 3 Drifters, one layer lower. If it escapes, every hidden layer costs a life." },
+
+    { "type": "popup", "title": "Bombardier Beetle", "art": "beetle", "coins": 520,
+      "body": "Its bombs blast a whole cluster at once, just what you want when a Froth splits. It cannot aim at anything right next to it. Here are the coins for one." },
+
+    { "type": "place", "bug": "beetle", "spot": [230, 420],
+      "hint": "Drag the Bombardier Beetle onto the glowing circle." },
+
+    { "type": "round", "bubbles": "D2 F2 D2 F2 D2 F3 D2", "gap": 1.2,
+      "hint": "Tap Send round 3.",
+      "running": "Watch a Froth split into three." },
+
+    { "type": "popup", "title": "Mirage", "art": "mirage",
+      "body": "Ghost shaped, it flickers between solid and hazy. While hazy it cannot be hit, and your Bee and Beetle cannot even aim at it. A Froth can be a Mirage too, and so are all its children." },
+
+    { "type": "popup", "title": "Spittlebug", "art": "spittlebug", "coins": 400,
+      "body": "It spits foam onto the path. Foam slows bubbles and holds a Mirage solid, so every bug can pop it." },
+
+    { "type": "place", "bug": "spittlebug", "spot": [500, 380],
+      "hint": "Drag the Spittlebug onto the glowing circle." },
+
+    { "type": "round", "bubbles": "MD1 MD2 D2 MD2 MF2 D3 MD3 MD2", "gap": 1.2,
+      "hint": "Tap Send round 4.",
+      "running": "Foam catches the Mirages. Watch them turn solid." },
+
+    { "type": "popup", "title": "The rest of the team", "art": "team", "coins": 1000,
+      "body": "One last round, and this one is yours. Buy any bug you like, put it anywhere that shows green, then send the round." },
+
+    { "type": "round", "freeShop": true, "bubbles": "D3 D3 F2 D2 MD3 D4 F3 MD2 D3 MF2 D4 D5", "gap": 0.9,
+      "hint": "Buy any bug you like, then tap Send round 5.",
+      "running": "Everything at once. Nice and calm." },
+
+    { "type": "end", "title": "Tutorial complete!",
+      "body": "You know layers, Froth and Mirage. The garden is yours. You can play this again from Settings." }
+  ]
+}

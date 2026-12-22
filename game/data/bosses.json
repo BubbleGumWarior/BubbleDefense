@@ -1,0 +1,46 @@
+{
+  "bosses": [
+    {
+      "id": "storm", "name": "Storm Cell", "look": "storm", "kind": "drifter",
+      "rounds": [40], "modes": [],
+      "layers": 1200, "radius": 50, "speed": 0.55, "escort": 0.6, "arrive": 0.5,
+      "phases": [
+        { "from": 1.0, "say": "A Storm Cell rolls in!" },
+        { "from": 0.66, "say": "Skimmers! The storm sends bubbles that hop ahead.", "spawn": { "kind": "skimmer", "layers": 10, "count": 2, "every": 4 } },
+        { "from": 0.33, "say": "Rain! Everything near it is soaked.", "rain": { "radius": 260, "bonus": 0.5 } }
+      ]
+    },
+    {
+      "id": "leviathan", "name": "Tidal Leviathan", "look": "leviathan", "kind": "drifter",
+      "rounds": [80], "modes": ["hard", "impossible"],
+      "layers": 1800, "radius": 58, "speed": 0.5, "escort": 0.5, "arrive": 0.4,
+      "phases": [
+        { "from": 1.0, "say": "The Tidal Leviathan rises, shell and all.", "armor": 5 },
+        { "from": 0.66, "say": "It sheds its shell and surges, Menders and all!", "armor": 1, "speed": 1.7, "spawn": { "kind": "warden", "layers": 6, "count": 2, "every": 7, "with": { "kind": "mender", "layers": 30, "haste": 0.5 } } },
+        { "from": 0.33, "say": "A tidal slam jams the nearest bugs!", "speed": 0.8, "stun": { "every": 8, "seconds": 3, "towers": 3 } }
+      ]
+    },
+    {
+      "id": "umbra", "name": "Umbra, the Eclipse Colossus", "look": "umbra", "kind": "warden",
+      "rounds": [120], "modes": ["impossible"],
+      "layers": 3000, "radius": 62, "speed": 0.45, "escort": 0.5, "arrive": 0.4,
+      "phases": [
+        { "from": 1.0, "say": "Umbra marches under a black sun.", "spawn": { "kind": "warden", "layers": 8, "count": 1, "every": 8 } },
+        { "from": 0.66, "say": "Blackout! Every light shrinks.", "lightMul": 0.45, "spawn": { "kind": "drifter", "layers": 16, "count": 2, "every": 6, "mirage": true } },
+        { "from": 0.33, "say": "Umbra splits in three!", "split": 3 }
+      ]
+    },
+    {
+      "id": "mother", "name": "Mother Bubble", "look": "mother", "kind": "drifter",
+      "finale": true,
+      "layers": 3600, "modeLayers": { "easy": 2200, "medium": 3600, "hard": 5000, "impossible": 8000 },
+      "radius": 66, "speed": 0.5, "escort": 0.6, "arrive": 0.5,
+      "phases": [
+        { "from": 1.0, "say": "Mother Bubble! She sheds Froth.", "spawn": { "kind": "froth", "layers": 6, "count": 3, "every": 5 } },
+        { "from": 0.75, "say": "Her armour closes: damage is cut to a fifth.", "armor": 5, "spawn": { "kind": "warden", "layers": 5, "count": 2, "every": 8 } },
+        { "from": 0.5, "say": "She turns hazy! Hit her while she is solid.", "hazy": true, "spawn": { "kind": "froth", "layers": 8, "count": 2, "every": 6, "mirage": true } },
+        { "from": 0.25, "say": "Rush! She sprints and calls Skimmers.", "speed": 1.8, "spawn": { "kind": "skimmer", "layers": 12, "count": 3, "every": 3 } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "startCoins": 800,
+  "startLives": 100,
+  "roundCoins": 100,
+  "rounds": 80,
+  "pay": [{ "fromRound": 1, "coinsPerLayer": 1 }]
+}

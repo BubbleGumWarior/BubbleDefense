@@ -1,0 +1,8 @@
+{
+  "modes": [
+    { "id": "easy", "name": "Easy", "costMul": 0.85, "lives": 150, "coins": 800, "rounds": 60 },
+    { "id": "medium", "name": "Medium", "costMul": 1.0, "lives": 100, "coins": 800, "rounds": 80 },
+    { "id": "hard", "name": "Hard", "costMul": 1.1, "lives": 60, "coins": 800, "rounds": 100 },
+    { "id": "impossible", "name": "Impossible", "costMul": 1.25, "lives": 1, "coins": 800, "rounds": 150 }
+  ]
+}

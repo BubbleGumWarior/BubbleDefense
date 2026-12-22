@@ -1,0 +1,242 @@
+{
+  "rules": { "abilityLevel": 3, "maxLevel": 20, "xpPerSecond": 1, "xpPerPop": 0.1, "xpStep": 10, "modCost": 0.1, "modUnlockPops": 1000 },
+  "heroes": [
+    {
+      "id": "honey", "name": "Honey", "kind": "Worker Bee", "rarity": "Common", "color": "8ab34e",
+      "about": "A reliable ranged hero that is good almost anywhere.",
+      "shot": "Fires stings that chase their bubble and carry on into another one.",
+      "cost": 600, "footprint": 48, "range": 260, "cooldown": 0.5, "pops": 1,
+      "base": { "shots": 1, "pierce": 2 },
+      "growth": { "rate": 0.05, "range": 0.008 },
+      "steps": [
+        { "level": 7, "mods": { "pops": 1 } },
+        { "level": 10, "mods": { "shots": 1 } },
+        { "level": 14, "mods": { "pops": 1 } }
+      ],
+      "mods": [
+        {"id":"lance","slot":"attack","name":"Lance Sting","weight":2,"text":"A heavy sting flies straight through a whole line of bubbles.","giveUp":"Homing and attack speed","stats":{"lance":1,"rateX":-0.4}},
+        {"id":"honeyPot","slot":"ability","name":"Honey Pot","weight":2,"text":"Tap a spot to drop a sticky pool that slows bubbles.","giveUp":"The barrage's damage","stats":{"honeyPot":140}},
+        {"id":"hiveMind","slot":"passive","name":"Hive Mind","weight":1,"text":"Bees near her attack faster.","giveUp":"Some of her own attack speed","stats":{"hive":220,"hiveRate":0.25,"rateX":-0.2}}
+      ],
+      "attack": "Homing stings at medium range.",
+      "ability": "Sting Barrage",
+      "abilityText": "Homing stings at the strongest bubbles anywhere in the yard.",
+      "abilityCooldown": 30,
+      "passive": "", "passiveText": ""
+    },
+    {
+      "id": "stag", "name": "Captain Stag", "kind": "Stag Beetle", "rarity": "Rare", "color": "3f9a96",
+      "about": "A short range brawler. Put him right against a bend.",
+      "shot": "A swipe of his jaws across the bubbles in front of him, all at once. Nothing flies, so nothing misses.",
+      "cost": 700, "footprint": 52, "range": 165, "cooldown": 0.9, "pops": 3,
+      "base": { "pierce": 3 },
+      "growth": { "rate": 0.03, "range": 0.006 },
+      "steps": [
+        { "level": 6, "mods": { "pops": 1, "pierce": 1 } },
+        { "level": 11, "mods": { "pops": 1 } },
+        { "level": 13, "mods": { "pierce": 1 } },
+        { "level": 16, "mods": { "pops": 1 } }
+      ],
+      "mods": [
+        {"id":"fullCircle","slot":"attack","name":"Full Circle","weight":2,"text":"He swipes all the way around and catches more bubbles.","giveUp":"A layer of popping power","stats":{"circle":1,"pierce":3,"pops":-1}},
+        {"id":"jawLock","slot":"ability","name":"Jaw Lock","weight":2,"text":"Strips every layer off the toughest bubble in reach.","giveUp":"Charge's knockback and crowd damage","stats":{"jawLock":1}},
+        {"id":"momentum","slot":"passive","name":"Momentum","weight":2,"text":"Attacks faster the longer he keeps hitting.","giveUp":"Slower when starting cold, and Thick Shell","stats":{"momentum":1}}
+      ],
+      "attack": "Wide jaw swipe at short range, several layers a hit.",
+      "ability": "Charge",
+      "abilityText": "Knocks the bubbles around him back along the track.",
+      "abilityCooldown": 25,
+      "passive": "Thick Shell",
+      "passiveText": "Gloop cannot slow him, and Boomers cannot stun him (Boomers are not in the game yet)."
+    },
+    {
+      "id": "luna", "name": "Luna", "kind": "Moth", "rarity": "Epic", "color": "e46f4e",
+      "about": "A support hero. Her glow helps the bugs around her and lights the night.",
+      "shot": "Drifts a mote of moon dust that follows its bubble until it lands. Her real strength is the glow around her.",
+      "cost": 750, "footprint": 48, "range": 240, "cooldown": 1.3, "pops": 1,
+      "base": { "pierce": 1, "light": 1, "boost": 0.2, "zone": 150, "zoneTime": 5 },
+      "growth": { "rate": 0.02, "range": 0.01, "boost": 0.01, "zoneTime": 0.15 },
+      "steps": [
+        { "level": 8, "mods": { "pops": 1 } },
+        { "level": 16, "mods": { "pops": 1 } }
+      ],
+      "mods": [
+        {"id":"dazzleDust","slot":"attack","name":"Dazzle Dust","weight":2,"text":"Her dust stops each bubble briefly, once.","giveUp":"All her attack's popping","stats":{"dazzle":1}},
+        {"id":"fullMoon","slot":"ability","name":"Full Moon","weight":2,"text":"Lights the whole yard and holds every Mirage solid for a few seconds.","giveUp":"The aimed pool and its slow","stats":{"fullMoon":1}},
+        {"id":"sharedGlow","slot":"passive","name":"Shared Glow","weight":2,"text":"Every bug in her glow attacks faster, and can still hit hazy Mirages.","giveUp":"The bigger boost for Firefly, Lantern Bug, Spittlebug and Snail","stats":{"sharedGlow":0.5}}
+      ],
+      "attack": "Light moon dust.",
+      "ability": "Moonlight",
+      "abilityText": "A pool of light that slows bubbles, shows them at night and holds Mirages solid.",
+      "abilityCooldown": 30,
+      "passive": "Night-glow",
+      "passiveText": "Bugs in her glow can hit hazy Mirages. Firefly, Lantern Bug, Spittlebug and Snail also work faster and strip more. At night the glow lights bubbles."
+    },
+    {
+      "id": "vex", "name": "Vex", "kind": "Scorpion", "rarity": "Epic", "color": "e46f4e",
+      "about": "Damage over time. Given enough track, a bubble that has been stung is as good as popped.",
+      "shot": "A sting from the tail that lands at once and leaves venom behind. The venom strips layers every second until the bubble is gone, so the tail moves on to the next clean bubble and waits if there is none.",
+      "cost": 750, "footprint": 50, "range": 270, "cooldown": 0.9, "pops": 0,
+      "base": { "venomRate": 1, "soften": 0.25, "nightSight": 1 },
+      "growth": { "venomRate": 1 },
+      "steps": [],
+      "mods": [
+        {"id":"twinSting","slot":"attack","name":"Twin Sting","weight":2,"text":"Stings two bubbles at once.","giveUp":"Half the poison's speed","stats":{"twin":2,"venomX":-0.5}},
+        {"id":"venomLeap","slot":"soften","name":"Venom Leap","weight":2,"text":"Poison jumps to another bubble when its host is gone.","giveUp":"The extra damage from Softening Venom","stats":{"leap":300,"soften":-0.25}},
+        {"id":"numbingVenom","slot":"nightVenom","name":"Numbing Venom","weight":3,"text":"Poisoned bubbles move slower.","giveUp":"Poisoned bubbles no longer glow at night","stats":{"numb":0.35}}
+      ],
+      "attack": "Poisons one bubble at a time, then picks the next clean one. The poison never wears off and pops layers until the bubble is gone.",
+      "ability": "",
+      "abilityText": "",
+      "abilityCooldown": 0,
+      "passive": "Softening Venom and Night Venom",
+      "passiveText": "Other bugs' hits take 25% more off poisoned bubbles. Poisoned bubbles glow in the dark, and Vex sees at night."
+    },
+    {
+      "id": "queen", "name": "Queen Bee", "kind": "Queen", "rarity": "Legendary", "color": "e8b42c",
+      "about": "Covers the whole track, wherever you put her.",
+      "shot": "She does not attack herself. Her helper bees each patrol their own stretch of the track, stop at the bubbles they find and sting them up close.",
+      "cost": 1000, "footprint": 56, "range": 0, "cooldown": 0.65, "pops": 1,
+      "base": { "helpers": 3, "reach": 85 },
+      "growth": { "rate": 0.03 },
+      "steps": [
+        { "level": 5, "mods": { "helpers": 1 } },
+        { "level": 8, "mods": { "pops": 1 } },
+        { "level": 10, "mods": { "helpers": 1 } },
+        { "level": 15, "mods": { "helpers": 1 } },
+        { "level": 16, "mods": { "pops": 1 } },
+        { "level": 20, "mods": { "helpers": 1 } }
+      ],
+      "mods": [
+        {"id":"royalGuard","slot":"attack","name":"Royal Guard","weight":1,"text":"Her helpers stay close and attack together.","giveUp":"Patrolling the whole track","stats":{"guard":240}},
+        {"id":"royalDecree","slot":"ability","name":"Royal Decree","weight":3,"text":"Every bug in the yard attacks faster for a short time.","giveUp":"The swarm","stats":{"decree":0.5}},
+        {"id":"hiveTax","slot":"passive","name":"Hive Tax","weight":2,"text":"Bubbles her bees pop pay half as many coins again.","giveUp":"One helper","stats":{"tax":0.5,"helpers":-1}}
+      ],
+      "attack": "Helper bees patrol the whole track.",
+      "ability": "Royal Swarm",
+      "abilityText": "A wave of bees flies the whole track from the end to the start.",
+      "abilityCooldown": 45,
+      "passive": "", "passiveText": ""
+    },
+    {
+      "id": "monarch", "name": "Monarch", "kind": "Butterfly", "rarity": "Legendary", "color": "e8b42c",
+      "about": "A support hero that can fly to wherever the help is needed.",
+      "shot": "Throws wing scales that home in on a bubble and pass through into another.",
+      "cost": 900, "footprint": 50, "range": 230, "cooldown": 0.85, "pops": 2,
+      "base": { "pierce": 2, "perch": 210, "perchRate": 0.15, "perchRange": 0.1, "recharge": 0 },
+      "growth": { "rate": 0.03, "range": 0.006, "perch": 4, "perchRate": 0.008, "recharge": 0.02 },
+      "steps": [
+        { "level": 7, "mods": { "pops": 1 } },
+        { "level": 10, "mods": { "pierce": 1 } },
+        { "level": 14, "mods": { "pops": 1 } },
+        { "level": 18, "mods": { "pierce": 1 } }
+      ],
+      "mods": [
+        {"id":"wingGust","slot":"attack","name":"Wing Gust","weight":2,"text":"Gusts push bubbles back along the track.","giveUp":"All her attack's popping","stats":{"gust":45}},
+        {"id":"strafingRun","slot":"ability","name":"Strafing Run","weight":2,"text":"Migration damages everything along her flight path.","giveUp":"A longer cooldown","stats":{"strafe":4,"cooldownX":0.25}},
+        {"id":"freshLanding","slot":"passive","name":"Fresh Landing","weight":2,"text":"Bugs where she lands get a big boost that fades until she moves again.","giveUp":"The steady perch boost","stats":{"freshLanding":15}}
+      ],
+      "attack": "Wing scales that pass through bubbles.",
+      "ability": "Migration",
+      "abilityText": "Flies to any free spot.",
+      "abilityCooldown": 40,
+      "passive": "Perch",
+      "passiveText": "Bugs near her attack faster and reach further."
+    },
+    {
+      "id": "brewster", "name": "Brewster", "kind": "Rhino Beetle", "rarity": "Rare", "color": "3f9a96",
+      "about": "A money hero who never fights. He takes coins at the bar after every round, and pours beers for the bugs around him. Put him among bugs that land lots of small hits.",
+      "shot": "He fires nothing. A bug within reach holds a beer, and every hit its shots land strips extra layers. Burns, beams, patches, poison and bleeding get nothing from it, and a bug with a few big hits gains far less than one with many small ones.",
+      "cost": 800, "footprint": 52, "range": 0, "cooldown": 1, "pops": 0,
+      "base": { "tips": 20, "beer": 1, "beerReach": 230 },
+      "growth": { "beerReach": 3 },
+      "steps": [
+        { "level": 8, "mods": { "beer": 1 } },
+        { "level": 16, "mods": { "beer": 1 } },
+        { "level": 20, "mods": { "keepBeer": 1 } }
+      ],
+      "mods": [
+        {"id":"tipJar","slot":"till","name":"Tip Jar","weight":2,"text":"Bugs holding his beer pay 20% more coins for what they pop.","giveUp":"Half of his takings after each round","stats":{"tipPay":0.2,"tipsX":-0.5}},
+        {"id":"lastOrders","slot":"ability","name":"Last Orders","weight":2,"text":"Every bug in the yard gets a beer for a few seconds.","giveUp":"Moving bugs","stats":{"lastOrders":1}},
+        {"id":"doubleShot","slot":"passive","name":"Double Shot","weight":2,"text":"His beers add one more layer to every hit.","giveUp":"A third of his beers' reach","stats":{"beer":1,"beerReach":-80}}
+      ],
+      "attack": "None. He takes 20 coins for each of his levels after every round.",
+      "ability": "New Seat",
+      "abilityText": "Tap one of your bugs, then a free spot: he moves it there, upgrades and all.",
+      "abilityCooldown": 40,
+      "passive": "Round of Beers",
+      "passiveText": "Bugs near him strip more layers with every hit their shots land. At level 20 a beer never wears off: a bug keeps it wherever it goes."
+    },
+    {
+      "id": "silk", "name": "Silk", "kind": "Garden Spider", "rarity": "Rare", "color": "d9a02c",
+      "about": "A control hero. Her webs slow bubbles and make every hit on them count for more.",
+      "shot": "A bolt of silk that pops a layer and tangles the bubble: it is slowed and softened for a few seconds, so every bug's hits take more off it.",
+      "cost": 700, "footprint": 50, "range": 250, "cooldown": 1.0, "pops": 1,
+      "base": { "shots": 1, "pierce": 1, "web": 0.45, "webTime": 2.5, "sticky": 0.2 },
+      "growth": { "rate": 0.03, "range": 0.006, "sticky": 0.008, "webTime": 0.08 },
+      "steps": [
+        { "level": 8, "mods": { "pops": 1 } },
+        { "level": 16, "mods": { "pops": 1 } }
+      ],
+      "mods": [
+        {"id":"twinStrand","slot":"attack","name":"Twin Strand","weight":2,"text":"Spins a second bolt at the next bubble along.","giveUp":"A quarter of her attack speed","stats":{"shots":1,"rateX":-0.25}},
+        {"id":"cocoon","slot":"ability","name":"Cocoon","weight":2,"text":"Wraps the bubbles furthest along the whole track, stopping them for a moment.","giveUp":"The big web and its slow","stats":{"cocoon":1}},
+        {"id":"longSilk","slot":"passive","name":"Long Silk","weight":1,"text":"Her webs hold twice as long.","giveUp":"Half of the extra damage on webbed bubbles","stats":{"longSilk":1}}
+      ],
+      "attack": "Silk bolts that slow and soften a bubble.",
+      "ability": "Spin a Web",
+      "abilityText": "Tap a spot: a big web there slows bubbles by 60% and makes every hit on them take more.",
+      "abilityCooldown": 30,
+      "passive": "Sticky Silk",
+      "passiveText": "Bubbles she has webbed take 20% more from every hit, and more with each level."
+    },
+    {
+      "id": "rolo", "name": "Rolo", "kind": "Dung Beetle", "rarity": "Rare", "color": "8a6a3e",
+      "about": "A heavy hitter that clears the track in front of him and shoves the rest back.",
+      "shot": "He shoves a ball of clay along the track. It rolls through several bubbles, popping them and knocking each one back.",
+      "cost": 800, "footprint": 52, "range": 240, "cooldown": 1.2, "pops": 3,
+      "base": { "pierce": 4, "knock": 70 },
+      "growth": { "rate": 0.025, "range": 0.004, "knock": 2 },
+      "steps": [
+        { "level": 6, "mods": { "pops": 1 } },
+        { "level": 11, "mods": { "pierce": 1 } },
+        { "level": 16, "mods": { "pops": 1 } }
+      ],
+      "mods": [
+        {"id":"boulder","slot":"attack","name":"Boulder","weight":2,"text":"A huge ball that rolls through every bubble in its way and pops a layer more.","giveUp":"Half of his attack speed","stats":{"boulder":1,"rateX":-0.5}},
+        {"id":"rockfall","slot":"ability","name":"Rockfall","weight":2,"text":"Tap a spot: rocks crash down there, crushing and pushing back what is under them.","giveUp":"The ball down every track","stats":{"rockfall":1}},
+        {"id":"ballast","slot":"passive","name":"Ballast","weight":1,"text":"His ball knocks bubbles back much further.","giveUp":"A seventh of his attack speed","stats":{"knock":50,"rateX":-0.15}}
+      ],
+      "attack": "A rolling clay ball that pierces and knocks back.",
+      "ability": "Big Roll",
+      "abilityText": "A huge ball of clay rolls down every track from the end to the start, crushing bubbles on the way.",
+      "abilityCooldown": 35,
+      "passive": "", "passiveText": ""
+    },
+    {
+      "id": "dot", "name": "Dot", "kind": "Ladybug", "rarity": "Epic", "color": "e05a3c",
+      "about": "A guardian. She hits hardest at the end of the track and makes leaks cost less.",
+      "shot": "Homing spots that pop a layer, and two more on a bubble in the last quarter of the track. Her charm takes lives off every leak.",
+      "cost": 750, "footprint": 48, "range": 250, "cooldown": 0.6, "pops": 1,
+      "base": { "shots": 1, "pierce": 2, "lastStand": 2, "charm": 1 },
+      "growth": { "rate": 0.03, "range": 0.006 },
+      "steps": [
+        { "level": 7, "mods": { "pops": 1 } },
+        { "level": 10, "mods": { "charm": 1 } },
+        { "level": 14, "mods": { "pops": 1 } },
+        { "level": 20, "mods": { "charm": 1 } }
+      ],
+      "mods": [
+        {"id":"spotVolley","slot":"attack","name":"Spot Volley","weight":2,"text":"Fires a second spot at the next bubble along.","giveUp":"A third of her attack speed","stats":{"shots":1,"rateX":-0.35}},
+        {"id":"mend","slot":"ability","name":"Mend","weight":2,"text":"Gives back some of the lives that were lost.","giveUp":"The ward against leaks","stats":{"mend":1}},
+        {"id":"spotCheck","slot":"passive","name":"Spot Check","weight":2,"text":"Her spots pass through two more bubbles.","giveUp":"Lucky Charm","stats":{"pierce":2,"noCharm":1}}
+      ],
+      "attack": "Homing spots, harder on bubbles in the last quarter of the track.",
+      "ability": "Guardian Ward",
+      "abilityText": "For a few seconds, no bubble that leaks costs a life.",
+      "abilityCooldown": 40,
+      "passive": "Lucky Charm",
+      "passiveText": "Every bubble that gets through costs 1 life less. 2 less at level 10 and 3 less at level 20."
+    }
+  ]
+}

@@ -1,0 +1,1963 @@
+{
+ "order": [
+  "water",
+  "trail",
+  "legs",
+  "glow",
+  "tail",
+  "body",
+  "skin",
+  "shell",
+  "arms",
+  "wings",
+  "wingskin",
+  "back",
+  "top"
+ ],
+ "bugs": {
+  "bee": {
+   "wingPivot": [
+    100,
+    78
+   ],
+   "base": {
+    "legs": "bee-base-legs.svg",
+    "body": "bee-base-body.svg",
+    "wings": "bee-base-wings.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "skin": "bee-p1t1-skin.svg"
+     },
+     {
+      "skin": "bee-p1t2-skin.svg"
+     },
+     {
+      "skin": "bee-p1t3-skin.svg",
+      "top": "bee-p1t3-top.svg"
+     },
+     {
+      "skin": "bee-p1t4-skin.svg",
+      "top": "bee-p1t4-top.svg"
+     },
+     {
+      "skin": "bee-p1t5-skin.svg",
+      "top": "bee-p1t5-top.svg"
+     },
+     {
+      "skin": "bee-p1t6-skin.svg",
+      "top": "bee-p1t6-top.svg"
+     }
+    ],
+    [
+     {
+      "tail": "bee-p2t0-tail.svg"
+     },
+     {
+      "tail": "bee-p2t1-tail.svg"
+     },
+     {
+      "tail": "bee-p2t2-tail.svg"
+     },
+     {
+      "tail": "bee-p2t3-tail.svg"
+     },
+     {
+      "tail": "bee-p2t4-tail.svg"
+     },
+     {
+      "tail": "bee-p2t5-tail.svg"
+     },
+     {
+      "tail": "bee-p2t6-tail.svg"
+     }
+    ],
+    [
+     {
+      "top": "bee-p3t0-top.svg"
+     },
+     {
+      "top": "bee-p3t1-top.svg"
+     },
+     {
+      "top": "bee-p3t2-top.svg"
+     },
+     {
+      "top": "bee-p3t3-top.svg"
+     },
+     {
+      "top": "bee-p3t4-top.svg"
+     },
+     {
+      "top": "bee-p3t5-top.svg"
+     },
+     {
+      "top": "bee-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "beetle": {
+   "wingPivot": null,
+   "base": {
+    "legs": "beetle-base-legs.svg",
+    "body": "beetle-base-body.svg"
+   },
+   "parts": [
+    [
+     {
+      "top": "beetle-p1t0-top.svg"
+     },
+     {
+      "top": "beetle-p1t1-top.svg"
+     },
+     {
+      "top": "beetle-p1t2-top.svg"
+     },
+     {
+      "top": "beetle-p1t3-top.svg"
+     },
+     {
+      "top": "beetle-p1t4-top.svg"
+     },
+     {
+      "top": "beetle-p1t5-top.svg"
+     },
+     {
+      "top": "beetle-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "skin": "beetle-p2t1-skin.svg"
+     },
+     {
+      "skin": "beetle-p2t2-skin.svg"
+     },
+     {
+      "skin": "beetle-p2t3-skin.svg"
+     },
+     {
+      "skin": "beetle-p2t4-skin.svg"
+     },
+     {
+      "skin": "beetle-p2t5-skin.svg"
+     },
+     {
+      "skin": "beetle-p2t6-skin.svg"
+     }
+    ],
+    [
+     {
+      "top": "beetle-p3t0-top.svg"
+     },
+     {
+      "top": "beetle-p3t1-top.svg"
+     },
+     {
+      "top": "beetle-p3t2-top.svg"
+     },
+     {
+      "top": "beetle-p3t3-top.svg"
+     },
+     {
+      "top": "beetle-p3t4-top.svg"
+     },
+     {
+      "top": "beetle-p3t5-top.svg"
+     },
+     {
+      "top": "beetle-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "spittlebug": {
+   "wingPivot": null,
+   "base": {
+    "body": "spittlebug-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "top": "spittlebug-p1t1-top.svg"
+     },
+     {
+      "top": "spittlebug-p1t2-top.svg"
+     },
+     {
+      "top": "spittlebug-p1t3-top.svg"
+     },
+     {
+      "top": "spittlebug-p1t4-top.svg"
+     },
+     {
+      "top": "spittlebug-p1t5-top.svg"
+     },
+     {
+      "top": "spittlebug-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "skin": "spittlebug-p2t1-skin.svg"
+     },
+     {
+      "skin": "spittlebug-p2t2-skin.svg"
+     },
+     {
+      "skin": "spittlebug-p2t3-skin.svg"
+     },
+     {
+      "skin": "spittlebug-p2t4-skin.svg"
+     },
+     {
+      "skin": "spittlebug-p2t5-skin.svg"
+     },
+     {
+      "skin": "spittlebug-p2t6-skin.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "water": "spittlebug-p3t1-water.svg"
+     },
+     {
+      "water": "spittlebug-p3t2-water.svg"
+     },
+     {
+      "water": "spittlebug-p3t3-water.svg"
+     },
+     {
+      "water": "spittlebug-p3t4-water.svg"
+     },
+     {
+      "water": "spittlebug-p3t5-water.svg"
+     },
+     {
+      "water": "spittlebug-p3t6-water.svg"
+     }
+    ]
+   ]
+  },
+  "firefly": {
+   "wingPivot": [
+    100,
+    90
+   ],
+   "base": {
+    "legs": "firefly-base-legs.svg",
+    "glow": "firefly-base-glow.svg",
+    "body": "firefly-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "skin": "firefly-p1t1-skin.svg"
+     },
+     {
+      "skin": "firefly-p1t2-skin.svg"
+     },
+     {
+      "skin": "firefly-p1t3-skin.svg"
+     },
+     {
+      "skin": "firefly-p1t4-skin.svg"
+     },
+     {
+      "skin": "firefly-p1t5-skin.svg"
+     },
+     {
+      "skin": "firefly-p1t6-skin.svg"
+     }
+    ],
+    [
+     {
+      "top": "firefly-p2t0-top.svg"
+     },
+     {
+      "top": "firefly-p2t1-top.svg"
+     },
+     {
+      "top": "firefly-p2t2-top.svg"
+     },
+     {
+      "top": "firefly-p2t3-top.svg"
+     },
+     {
+      "top": "firefly-p2t4-top.svg"
+     },
+     {
+      "top": "firefly-p2t5-top.svg"
+     },
+     {
+      "top": "firefly-p2t6-top.svg"
+     }
+    ],
+    [
+     {
+      "wings": "firefly-p3t0-wings.svg"
+     },
+     {
+      "wings": "firefly-p3t1-wings.svg"
+     },
+     {
+      "wings": "firefly-p3t2-wings.svg"
+     },
+     {
+      "wings": "firefly-p3t3-wings.svg",
+      "wingskin": "firefly-p3t3-wingskin.svg"
+     },
+     {
+      "wings": "firefly-p3t4-wings.svg",
+      "wingskin": "firefly-p3t4-wingskin.svg"
+     },
+     {
+      "wings": "firefly-p3t5-wings.svg",
+      "wingskin": "firefly-p3t5-wingskin.svg"
+     },
+     {
+      "wings": "firefly-p3t6-wings.svg",
+      "wingskin": "firefly-p3t6-wingskin.svg"
+     }
+    ]
+   ]
+  },
+  "dragonfly": {
+   "wingPivot": [
+    100,
+    74
+   ],
+   "base": {
+    "legs": "dragonfly-base-legs.svg",
+    "body": "dragonfly-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "top": "dragonfly-p1t1-top.svg"
+     },
+     {
+      "top": "dragonfly-p1t2-top.svg"
+     },
+     {
+      "top": "dragonfly-p1t3-top.svg"
+     },
+     {
+      "top": "dragonfly-p1t4-top.svg"
+     },
+     {
+      "top": "dragonfly-p1t5-top.svg"
+     },
+     {
+      "top": "dragonfly-p1t6-top.svg"
+     }
+    ],
+    [
+     {
+      "wings": "dragonfly-p2t0-wings.svg"
+     },
+     {
+      "wings": "dragonfly-p2t1-wings.svg"
+     },
+     {
+      "wings": "dragonfly-p2t2-wings.svg",
+      "wingskin": "dragonfly-p2t2-wingskin.svg"
+     },
+     {
+      "wings": "dragonfly-p2t3-wings.svg",
+      "wingskin": "dragonfly-p2t3-wingskin.svg"
+     },
+     {
+      "wings": "dragonfly-p2t4-wings.svg",
+      "wingskin": "dragonfly-p2t4-wingskin.svg"
+     },
+     {
+      "wings": "dragonfly-p2t5-wings.svg",
+      "wingskin": "dragonfly-p2t5-wingskin.svg"
+     },
+     {
+      "wings": "dragonfly-p2t6-wings.svg",
+      "wingskin": "dragonfly-p2t6-wingskin.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "skin": "dragonfly-p3t1-skin.svg"
+     },
+     {
+      "skin": "dragonfly-p3t2-skin.svg"
+     },
+     {
+      "skin": "dragonfly-p3t3-skin.svg"
+     },
+     {
+      "skin": "dragonfly-p3t4-skin.svg"
+     },
+     {
+      "skin": "dragonfly-p3t5-skin.svg"
+     },
+     {
+      "skin": "dragonfly-p3t6-skin.svg"
+     }
+    ]
+   ]
+  },
+  "mosquito": {
+   "wingPivot": [
+    100,
+    86
+   ],
+   "base": {
+    "legs": "mosquito-base-legs.svg",
+    "body": "mosquito-base-body.svg",
+    "wings": "mosquito-base-wings.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "top": "mosquito-p1t1-top.svg"
+     },
+     {
+      "top": "mosquito-p1t2-top.svg"
+     },
+     {
+      "top": "mosquito-p1t3-top.svg"
+     },
+     {
+      "top": "mosquito-p1t4-top.svg"
+     },
+     {
+      "top": "mosquito-p1t5-top.svg"
+     },
+     {
+      "top": "mosquito-p1t6-top.svg"
+     }
+    ],
+    [
+     {
+      "tail": "mosquito-p2t0-tail.svg"
+     },
+     {
+      "tail": "mosquito-p2t1-tail.svg"
+     },
+     {
+      "tail": "mosquito-p2t2-tail.svg"
+     },
+     {
+      "tail": "mosquito-p2t3-tail.svg"
+     },
+     {
+      "tail": "mosquito-p2t4-tail.svg"
+     },
+     {
+      "tail": "mosquito-p2t5-tail.svg"
+     },
+     {
+      "tail": "mosquito-p2t6-tail.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "back": "mosquito-p3t1-back.svg"
+     },
+     {
+      "back": "mosquito-p3t2-back.svg"
+     },
+     {
+      "back": "mosquito-p3t3-back.svg"
+     },
+     {
+      "back": "mosquito-p3t4-back.svg"
+     },
+     {
+      "back": "mosquito-p3t5-back.svg"
+     },
+     {
+      "back": "mosquito-p3t6-back.svg"
+     }
+    ]
+   ]
+  },
+  "cricket": {
+   "wingPivot": [
+    100,
+    100
+   ],
+   "base": {
+    "legs": "cricket-base-legs.svg",
+    "body": "cricket-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "top": "cricket-p1t1-top.svg"
+     },
+     {
+      "top": "cricket-p1t2-top.svg"
+     },
+     {
+      "top": "cricket-p1t3-top.svg"
+     },
+     {
+      "top": "cricket-p1t4-top.svg"
+     },
+     {
+      "top": "cricket-p1t5-top.svg"
+     },
+     {
+      "top": "cricket-p1t6-top.svg"
+     }
+    ],
+    [
+     {
+      "wings": "cricket-p2t0-wings.svg"
+     },
+     {
+      "wings": "cricket-p2t1-wings.svg"
+     },
+     {
+      "wings": "cricket-p2t2-wings.svg"
+     },
+     {
+      "wings": "cricket-p2t3-wings.svg"
+     },
+     {
+      "wings": "cricket-p2t4-wings.svg"
+     },
+     {
+      "wings": "cricket-p2t5-wings.svg"
+     },
+     {
+      "wings": "cricket-p2t6-wings.svg",
+      "wingskin": "cricket-p2t6-wingskin.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "back": "cricket-p3t1-back.svg"
+     },
+     {
+      "back": "cricket-p3t2-back.svg"
+     },
+     {
+      "back": "cricket-p3t3-back.svg"
+     },
+     {
+      "back": "cricket-p3t4-back.svg"
+     },
+     {
+      "back": "cricket-p3t5-back.svg"
+     },
+     {
+      "back": "cricket-p3t6-back.svg"
+     }
+    ]
+   ]
+  },
+  "mantis": {
+   "wingPivot": null,
+   "base": {
+    "legs": "mantis-base-legs.svg",
+    "body": "mantis-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "skin": "mantis-p1t1-skin.svg"
+     },
+     {
+      "skin": "mantis-p1t2-skin.svg"
+     },
+     {
+      "skin": "mantis-p1t3-skin.svg"
+     },
+     {
+      "skin": "mantis-p1t4-skin.svg"
+     },
+     {
+      "skin": "mantis-p1t5-skin.svg"
+     },
+     {
+      "skin": "mantis-p1t6-skin.svg"
+     }
+    ],
+    [
+     {
+      "arms": "mantis-p2t0-arms.svg"
+     },
+     {
+      "arms": "mantis-p2t1-arms.svg"
+     },
+     {
+      "arms": "mantis-p2t2-arms.svg"
+     },
+     {
+      "arms": "mantis-p2t3-arms.svg"
+     },
+     {
+      "arms": "mantis-p2t4-arms.svg"
+     },
+     {
+      "arms": "mantis-p2t5-arms.svg"
+     },
+     {
+      "arms": "mantis-p2t6-arms.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "top": "mantis-p3t1-top.svg"
+     },
+     {
+      "top": "mantis-p3t2-top.svg"
+     },
+     {
+      "top": "mantis-p3t3-top.svg"
+     },
+     {
+      "top": "mantis-p3t4-top.svg"
+     },
+     {
+      "top": "mantis-p3t5-top.svg"
+     },
+     {
+      "top": "mantis-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "snail": {
+   "wingPivot": null,
+   "base": {
+    "body": "snail-base-body.svg"
+   },
+   "parts": [
+    [
+     {
+      "trail": "snail-p1t0-trail.svg"
+     },
+     {
+      "trail": "snail-p1t1-trail.svg"
+     },
+     {
+      "trail": "snail-p1t2-trail.svg"
+     },
+     {
+      "trail": "snail-p1t3-trail.svg"
+     },
+     {
+      "trail": "snail-p1t4-trail.svg"
+     },
+     {
+      "trail": "snail-p1t5-trail.svg"
+     },
+     {
+      "trail": "snail-p1t6-trail.svg"
+     }
+    ],
+    [
+     {
+      "shell": "snail-p2t0-shell.svg"
+     },
+     {
+      "shell": "snail-p2t1-shell.svg"
+     },
+     {
+      "shell": "snail-p2t2-shell.svg"
+     },
+     {
+      "shell": "snail-p2t3-shell.svg"
+     },
+     {
+      "shell": "snail-p2t4-shell.svg"
+     },
+     {
+      "shell": "snail-p2t5-shell.svg"
+     },
+     {
+      "shell": "snail-p2t6-shell.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "top": "snail-p3t1-top.svg"
+     },
+     {
+      "top": "snail-p3t2-top.svg"
+     },
+     {
+      "top": "snail-p3t3-top.svg"
+     },
+     {
+      "top": "snail-p3t4-top.svg"
+     },
+     {
+      "top": "snail-p3t5-top.svg"
+     },
+     {
+      "top": "snail-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "lanternbug": {
+   "wingPivot": null,
+   "base": {
+    "legs": "lanternbug-base-legs.svg",
+    "glow": "lanternbug-base-glow.svg",
+    "body": "lanternbug-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "tail": "lanternbug-p1t1-tail.svg",
+      "top": "lanternbug-p1t1-top.svg"
+     },
+     {
+      "tail": "lanternbug-p1t2-tail.svg",
+      "top": "lanternbug-p1t2-top.svg"
+     },
+     {
+      "tail": "lanternbug-p1t3-tail.svg",
+      "top": "lanternbug-p1t3-top.svg"
+     },
+     {
+      "tail": "lanternbug-p1t4-tail.svg",
+      "top": "lanternbug-p1t4-top.svg"
+     },
+     {
+      "tail": "lanternbug-p1t5-tail.svg",
+      "top": "lanternbug-p1t5-top.svg"
+     },
+     {
+      "tail": "lanternbug-p1t6-tail.svg",
+      "top": "lanternbug-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "tail": "lanternbug-p2t1-tail.svg",
+      "skin": "lanternbug-p2t1-skin.svg"
+     },
+     {
+      "tail": "lanternbug-p2t2-tail.svg",
+      "skin": "lanternbug-p2t2-skin.svg"
+     },
+     {
+      "tail": "lanternbug-p2t3-tail.svg",
+      "skin": "lanternbug-p2t3-skin.svg"
+     },
+     {
+      "tail": "lanternbug-p2t4-tail.svg",
+      "skin": "lanternbug-p2t4-skin.svg"
+     },
+     {
+      "tail": "lanternbug-p2t5-tail.svg",
+      "skin": "lanternbug-p2t5-skin.svg"
+     },
+     {
+      "tail": "lanternbug-p2t6-tail.svg",
+      "skin": "lanternbug-p2t6-skin.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "back": "lanternbug-p3t1-back.svg"
+     },
+     {
+      "back": "lanternbug-p3t2-back.svg"
+     },
+     {
+      "back": "lanternbug-p3t3-back.svg"
+     },
+     {
+      "back": "lanternbug-p3t4-back.svg"
+     },
+     {
+      "back": "lanternbug-p3t5-back.svg"
+     },
+     {
+      "back": "lanternbug-p3t6-back.svg"
+     }
+    ]
+   ]
+  },
+  "assassin": {
+   "wingPivot": [
+    100,
+    104
+   ],
+   "base": {
+    "legs": "assassin-base-legs.svg",
+    "body": "assassin-base-body.svg",
+    "arms": "assassin-base-arms.svg",
+    "top": "assassin-base-top.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "skin": "assassin-p1t1-skin.svg",
+      "top": "assassin-p1t1-top.svg"
+     },
+     {
+      "skin": "assassin-p1t2-skin.svg",
+      "top": "assassin-p1t2-top.svg"
+     },
+     {
+      "skin": "assassin-p1t3-skin.svg",
+      "top": "assassin-p1t3-top.svg"
+     },
+     {
+      "tail": "assassin-p1t4-tail.svg",
+      "skin": "assassin-p1t4-skin.svg",
+      "top": "assassin-p1t4-top.svg"
+     },
+     {
+      "tail": "assassin-p1t5-tail.svg",
+      "skin": "assassin-p1t5-skin.svg",
+      "top": "assassin-p1t5-top.svg"
+     },
+     {
+      "glow": "assassin-p1t6-glow.svg",
+      "tail": "assassin-p1t6-tail.svg",
+      "skin": "assassin-p1t6-skin.svg",
+      "top": "assassin-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "arms": "assassin-p2t1-arms.svg"
+     },
+     {
+      "arms": "assassin-p2t2-arms.svg"
+     },
+     {
+      "arms": "assassin-p2t3-arms.svg"
+     },
+     {
+      "shell": "assassin-p2t4-shell.svg",
+      "arms": "assassin-p2t4-arms.svg"
+     },
+     {
+      "shell": "assassin-p2t5-shell.svg",
+      "arms": "assassin-p2t5-arms.svg",
+      "top": "assassin-p2t5-top.svg"
+     },
+     {
+      "shell": "assassin-p2t6-shell.svg",
+      "arms": "assassin-p2t6-arms.svg",
+      "top": "assassin-p2t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "legs": "assassin-p3t1-legs.svg",
+      "top": "assassin-p3t1-top.svg"
+     },
+     {
+      "legs": "assassin-p3t2-legs.svg",
+      "top": "assassin-p3t2-top.svg"
+     },
+     {
+      "legs": "assassin-p3t3-legs.svg",
+      "tail": "assassin-p3t3-tail.svg",
+      "top": "assassin-p3t3-top.svg"
+     },
+     {
+      "legs": "assassin-p3t4-legs.svg",
+      "tail": "assassin-p3t4-tail.svg",
+      "wings": "assassin-p3t4-wings.svg",
+      "top": "assassin-p3t4-top.svg"
+     },
+     {
+      "trail": "assassin-p3t5-trail.svg",
+      "legs": "assassin-p3t5-legs.svg",
+      "tail": "assassin-p3t5-tail.svg",
+      "wings": "assassin-p3t5-wings.svg",
+      "top": "assassin-p3t5-top.svg"
+     },
+     {
+      "trail": "assassin-p3t6-trail.svg",
+      "legs": "assassin-p3t6-legs.svg",
+      "glow": "assassin-p3t6-glow.svg",
+      "tail": "assassin-p3t6-tail.svg",
+      "wings": "assassin-p3t6-wings.svg",
+      "top": "assassin-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "waterstrider": {
+   "wingPivot": [
+    100,
+    100
+   ],
+   "base": {
+    "legs": "waterstrider-base-legs.svg",
+    "body": "waterstrider-base-body.svg",
+    "shell": "waterstrider-base-shell.svg",
+    "arms": "waterstrider-base-arms.svg",
+    "top": "waterstrider-base-top.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "skin": "waterstrider-p1t1-skin.svg",
+      "shell": "waterstrider-p1t1-shell.svg"
+     },
+     {
+      "legs": "waterstrider-p1t2-legs.svg",
+      "skin": "waterstrider-p1t2-skin.svg",
+      "shell": "waterstrider-p1t2-shell.svg"
+     },
+     {
+      "legs": "waterstrider-p1t3-legs.svg",
+      "skin": "waterstrider-p1t3-skin.svg",
+      "shell": "waterstrider-p1t3-shell.svg"
+     },
+     {
+      "legs": "waterstrider-p1t4-legs.svg",
+      "skin": "waterstrider-p1t4-skin.svg",
+      "shell": "waterstrider-p1t4-shell.svg"
+     },
+     {
+      "legs": "waterstrider-p1t5-legs.svg",
+      "tail": "waterstrider-p1t5-tail.svg",
+      "skin": "waterstrider-p1t5-skin.svg",
+      "shell": "waterstrider-p1t5-shell.svg"
+     },
+     {
+      "legs": "waterstrider-p1t6-legs.svg",
+      "glow": "waterstrider-p1t6-glow.svg",
+      "tail": "waterstrider-p1t6-tail.svg",
+      "skin": "waterstrider-p1t6-skin.svg",
+      "shell": "waterstrider-p1t6-shell.svg",
+      "top": "waterstrider-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "top": "waterstrider-p2t1-top.svg"
+     },
+     {
+      "top": "waterstrider-p2t2-top.svg"
+     },
+     {
+      "top": "waterstrider-p2t3-top.svg"
+     },
+     {
+      "arms": "waterstrider-p2t4-arms.svg",
+      "top": "waterstrider-p2t4-top.svg"
+     },
+     {
+      "arms": "waterstrider-p2t5-arms.svg",
+      "back": "waterstrider-p2t5-back.svg",
+      "top": "waterstrider-p2t5-top.svg"
+     },
+     {
+      "arms": "waterstrider-p2t6-arms.svg",
+      "back": "waterstrider-p2t6-back.svg",
+      "top": "waterstrider-p2t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "legs": "waterstrider-p3t1-legs.svg",
+      "skin": "waterstrider-p3t1-skin.svg",
+      "shell": "waterstrider-p3t1-shell.svg",
+      "top": "waterstrider-p3t1-top.svg"
+     },
+     {
+      "legs": "waterstrider-p3t2-legs.svg",
+      "skin": "waterstrider-p3t2-skin.svg",
+      "shell": "waterstrider-p3t2-shell.svg",
+      "top": "waterstrider-p3t2-top.svg"
+     },
+     {
+      "legs": "waterstrider-p3t3-legs.svg",
+      "skin": "waterstrider-p3t3-skin.svg",
+      "shell": "waterstrider-p3t3-shell.svg",
+      "top": "waterstrider-p3t3-top.svg"
+     },
+     {
+      "trail": "waterstrider-p3t4-trail.svg",
+      "legs": "waterstrider-p3t4-legs.svg",
+      "skin": "waterstrider-p3t4-skin.svg",
+      "shell": "waterstrider-p3t4-shell.svg",
+      "top": "waterstrider-p3t4-top.svg"
+     },
+     {
+      "trail": "waterstrider-p3t5-trail.svg",
+      "legs": "waterstrider-p3t5-legs.svg",
+      "skin": "waterstrider-p3t5-skin.svg",
+      "shell": "waterstrider-p3t5-shell.svg",
+      "back": "waterstrider-p3t5-back.svg",
+      "top": "waterstrider-p3t5-top.svg"
+     },
+     {
+      "trail": "waterstrider-p3t6-trail.svg",
+      "legs": "waterstrider-p3t6-legs.svg",
+      "glow": "waterstrider-p3t6-glow.svg",
+      "skin": "waterstrider-p3t6-skin.svg",
+      "shell": "waterstrider-p3t6-shell.svg",
+      "back": "waterstrider-p3t6-back.svg",
+      "top": "waterstrider-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "weevil": {
+   "wingPivot": null,
+   "base": {
+    "legs": "weevil-base-legs.svg",
+    "body": "weevil-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "top": "weevil-p1t1-top.svg"
+     },
+     {
+      "top": "weevil-p1t2-top.svg"
+     },
+     {
+      "top": "weevil-p1t3-top.svg"
+     },
+     {
+      "top": "weevil-p1t4-top.svg"
+     },
+     {
+      "top": "weevil-p1t5-top.svg"
+     },
+     {
+      "glow": "weevil-p1t6-glow.svg",
+      "top": "weevil-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "skin": "weevil-p2t1-skin.svg"
+     },
+     {
+      "skin": "weevil-p2t2-skin.svg"
+     },
+     {
+      "skin": "weevil-p2t3-skin.svg",
+      "top": "weevil-p2t3-top.svg"
+     },
+     {
+      "skin": "weevil-p2t4-skin.svg",
+      "top": "weevil-p2t4-top.svg"
+     },
+     {
+      "skin": "weevil-p2t5-skin.svg",
+      "top": "weevil-p2t5-top.svg"
+     },
+     {
+      "glow": "weevil-p2t6-glow.svg",
+      "skin": "weevil-p2t6-skin.svg",
+      "top": "weevil-p2t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "back": "weevil-p3t1-back.svg",
+      "top": "weevil-p3t1-top.svg"
+     },
+     {
+      "back": "weevil-p3t2-back.svg",
+      "top": "weevil-p3t2-top.svg"
+     },
+     {
+      "back": "weevil-p3t3-back.svg",
+      "top": "weevil-p3t3-top.svg"
+     },
+     {
+      "back": "weevil-p3t4-back.svg",
+      "top": "weevil-p3t4-top.svg"
+     },
+     {
+      "back": "weevil-p3t5-back.svg",
+      "top": "weevil-p3t5-top.svg"
+     },
+     {
+      "back": "weevil-p3t6-back.svg",
+      "top": "weevil-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "tumblebug": {
+   "wingPivot": null,
+   "base": {
+    "legs": "tumblebug-base-legs.svg",
+    "body": "tumblebug-base-body.svg",
+    "arms": "tumblebug-base-arms.svg",
+    "back": "tumblebug-base-back.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "top": "tumblebug-p1t1-top.svg"
+     },
+     {
+      "top": "tumblebug-p1t2-top.svg"
+     },
+     {
+      "top": "tumblebug-p1t3-top.svg"
+     },
+     {
+      "top": "tumblebug-p1t4-top.svg"
+     },
+     {
+      "top": "tumblebug-p1t5-top.svg"
+     },
+     {
+      "glow": "tumblebug-p1t6-glow.svg",
+      "top": "tumblebug-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "tail": "tumblebug-p2t1-tail.svg"
+     },
+     {
+      "tail": "tumblebug-p2t2-tail.svg"
+     },
+     {
+      "tail": "tumblebug-p2t3-tail.svg"
+     },
+     {
+      "tail": "tumblebug-p2t4-tail.svg"
+     },
+     {
+      "tail": "tumblebug-p2t5-tail.svg"
+     },
+     {
+      "tail": "tumblebug-p2t6-tail.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "trail": "tumblebug-p3t1-trail.svg",
+      "top": "tumblebug-p3t1-top.svg"
+     },
+     {
+      "trail": "tumblebug-p3t2-trail.svg",
+      "top": "tumblebug-p3t2-top.svg"
+     },
+     {
+      "trail": "tumblebug-p3t3-trail.svg",
+      "top": "tumblebug-p3t3-top.svg"
+     },
+     {
+      "trail": "tumblebug-p3t4-trail.svg",
+      "top": "tumblebug-p3t4-top.svg"
+     },
+     {
+      "trail": "tumblebug-p3t5-trail.svg",
+      "top": "tumblebug-p3t5-top.svg"
+     },
+     {
+      "trail": "tumblebug-p3t6-trail.svg",
+      "top": "tumblebug-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "atlasmoth": {
+   "wingPivot": [
+    100,
+    100
+   ],
+   "base": {
+    "legs": "atlasmoth-base-legs.svg",
+    "body": "atlasmoth-base-body.svg",
+    "wings": "atlasmoth-base-wings.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "top": "atlasmoth-p1t1-top.svg"
+     },
+     {
+      "top": "atlasmoth-p1t2-top.svg"
+     },
+     {
+      "top": "atlasmoth-p1t3-top.svg"
+     },
+     {
+      "top": "atlasmoth-p1t4-top.svg"
+     },
+     {
+      "top": "atlasmoth-p1t5-top.svg"
+     },
+     {
+      "back": "atlasmoth-p1t6-back.svg",
+      "top": "atlasmoth-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "wingskin": "atlasmoth-p2t1-wingskin.svg"
+     },
+     {
+      "wingskin": "atlasmoth-p2t2-wingskin.svg"
+     },
+     {
+      "wingskin": "atlasmoth-p2t3-wingskin.svg"
+     },
+     {
+      "wingskin": "atlasmoth-p2t4-wingskin.svg"
+     },
+     {
+      "wingskin": "atlasmoth-p2t5-wingskin.svg"
+     },
+     {
+      "glow": "atlasmoth-p2t6-glow.svg",
+      "wingskin": "atlasmoth-p2t6-wingskin.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "glow": "atlasmoth-p3t1-glow.svg",
+      "top": "atlasmoth-p3t1-top.svg"
+     },
+     {
+      "glow": "atlasmoth-p3t2-glow.svg",
+      "top": "atlasmoth-p3t2-top.svg"
+     },
+     {
+      "glow": "atlasmoth-p3t3-glow.svg",
+      "top": "atlasmoth-p3t3-top.svg"
+     },
+     {
+      "glow": "atlasmoth-p3t4-glow.svg",
+      "top": "atlasmoth-p3t4-top.svg"
+     },
+     {
+      "glow": "atlasmoth-p3t5-glow.svg",
+      "top": "atlasmoth-p3t5-top.svg"
+     },
+     {
+      "glow": "atlasmoth-p3t6-glow.svg",
+      "top": "atlasmoth-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "gardenspider": {
+   "wingPivot": null,
+   "base": {
+    "trail": "gardenspider-base-trail.svg",
+    "legs": "gardenspider-base-legs.svg",
+    "body": "gardenspider-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "trail": "gardenspider-p1t1-trail.svg"
+     },
+     {
+      "trail": "gardenspider-p1t2-trail.svg"
+     },
+     {
+      "trail": "gardenspider-p1t3-trail.svg"
+     },
+     {
+      "trail": "gardenspider-p1t4-trail.svg"
+     },
+     {
+      "trail": "gardenspider-p1t5-trail.svg"
+     },
+     {
+      "trail": "gardenspider-p1t6-trail.svg",
+      "top": "gardenspider-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "skin": "gardenspider-p2t1-skin.svg",
+      "top": "gardenspider-p2t1-top.svg"
+     },
+     {
+      "skin": "gardenspider-p2t2-skin.svg",
+      "top": "gardenspider-p2t2-top.svg"
+     },
+     {
+      "skin": "gardenspider-p2t3-skin.svg",
+      "top": "gardenspider-p2t3-top.svg"
+     },
+     {
+      "skin": "gardenspider-p2t4-skin.svg",
+      "top": "gardenspider-p2t4-top.svg"
+     },
+     {
+      "skin": "gardenspider-p2t5-skin.svg",
+      "top": "gardenspider-p2t5-top.svg"
+     },
+     {
+      "glow": "gardenspider-p2t6-glow.svg",
+      "skin": "gardenspider-p2t6-skin.svg",
+      "top": "gardenspider-p2t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "trail": "gardenspider-p3t1-trail.svg"
+     },
+     {
+      "trail": "gardenspider-p3t2-trail.svg",
+      "legs": "gardenspider-p3t2-legs.svg"
+     },
+     {
+      "trail": "gardenspider-p3t3-trail.svg",
+      "legs": "gardenspider-p3t3-legs.svg"
+     },
+     {
+      "trail": "gardenspider-p3t4-trail.svg",
+      "legs": "gardenspider-p3t4-legs.svg"
+     },
+     {
+      "trail": "gardenspider-p3t5-trail.svg",
+      "legs": "gardenspider-p3t5-legs.svg"
+     },
+     {
+      "trail": "gardenspider-p3t6-trail.svg",
+      "legs": "gardenspider-p3t6-legs.svg"
+     }
+    ]
+   ]
+  },
+  "ladybird": {
+   "wingPivot": [
+    100,
+    110
+   ],
+   "base": {
+    "legs": "ladybird-base-legs.svg",
+    "body": "ladybird-base-body.svg",
+    "wings": "ladybird-base-wings.svg",
+    "back": "ladybird-base-back.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "back": "ladybird-p1t1-back.svg"
+     },
+     {
+      "back": "ladybird-p1t2-back.svg"
+     },
+     {
+      "back": "ladybird-p1t3-back.svg"
+     },
+     {
+      "back": "ladybird-p1t4-back.svg"
+     },
+     {
+      "back": "ladybird-p1t5-back.svg"
+     },
+     {
+      "tail": "ladybird-p1t6-tail.svg",
+      "back": "ladybird-p1t6-back.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "wingskin": "ladybird-p2t1-wingskin.svg",
+      "top": "ladybird-p2t1-top.svg"
+     },
+     {
+      "wingskin": "ladybird-p2t2-wingskin.svg",
+      "top": "ladybird-p2t2-top.svg"
+     },
+     {
+      "wingskin": "ladybird-p2t3-wingskin.svg",
+      "top": "ladybird-p2t3-top.svg"
+     },
+     {
+      "wingskin": "ladybird-p2t4-wingskin.svg",
+      "top": "ladybird-p2t4-top.svg"
+     },
+     {
+      "wingskin": "ladybird-p2t5-wingskin.svg",
+      "top": "ladybird-p2t5-top.svg"
+     },
+     {
+      "wingskin": "ladybird-p2t6-wingskin.svg",
+      "top": "ladybird-p2t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "top": "ladybird-p3t1-top.svg"
+     },
+     {
+      "top": "ladybird-p3t2-top.svg"
+     },
+     {
+      "top": "ladybird-p3t3-top.svg"
+     },
+     {
+      "top": "ladybird-p3t4-top.svg"
+     },
+     {
+      "top": "ladybird-p3t5-top.svg"
+     },
+     {
+      "glow": "ladybird-p3t6-glow.svg",
+      "top": "ladybird-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "stinkbug": {
+   "wingPivot": null,
+   "base": {
+    "legs": "stinkbug-base-legs.svg",
+    "body": "stinkbug-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "skin": "stinkbug-p1t1-skin.svg"
+     },
+     {
+      "skin": "stinkbug-p1t2-skin.svg"
+     },
+     {
+      "skin": "stinkbug-p1t3-skin.svg"
+     },
+     {
+      "skin": "stinkbug-p1t4-skin.svg"
+     },
+     {
+      "skin": "stinkbug-p1t5-skin.svg",
+      "top": "stinkbug-p1t5-top.svg"
+     },
+     {
+      "glow": "stinkbug-p1t6-glow.svg",
+      "skin": "stinkbug-p1t6-skin.svg",
+      "top": "stinkbug-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "trail": "stinkbug-p2t1-trail.svg"
+     },
+     {
+      "trail": "stinkbug-p2t2-trail.svg"
+     },
+     {
+      "trail": "stinkbug-p2t3-trail.svg"
+     },
+     {
+      "trail": "stinkbug-p2t4-trail.svg"
+     },
+     {
+      "trail": "stinkbug-p2t5-trail.svg"
+     },
+     {
+      "trail": "stinkbug-p2t6-trail.svg",
+      "glow": "stinkbug-p2t6-glow.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "skin": "stinkbug-p3t1-skin.svg",
+      "top": "stinkbug-p3t1-top.svg"
+     },
+     {
+      "skin": "stinkbug-p3t2-skin.svg",
+      "top": "stinkbug-p3t2-top.svg"
+     },
+     {
+      "skin": "stinkbug-p3t3-skin.svg",
+      "top": "stinkbug-p3t3-top.svg"
+     },
+     {
+      "skin": "stinkbug-p3t4-skin.svg",
+      "top": "stinkbug-p3t4-top.svg"
+     },
+     {
+      "skin": "stinkbug-p3t5-skin.svg",
+      "top": "stinkbug-p3t5-top.svg"
+     },
+     {
+      "glow": "stinkbug-p3t6-glow.svg",
+      "skin": "stinkbug-p3t6-skin.svg",
+      "top": "stinkbug-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "farmant": {
+   "wingPivot": null,
+   "base": {
+    "legs": "farmant-base-legs.svg",
+    "body": "farmant-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "back": "farmant-p1t1-back.svg"
+     },
+     {
+      "back": "farmant-p1t2-back.svg"
+     },
+     {
+      "back": "farmant-p1t3-back.svg"
+     },
+     {
+      "back": "farmant-p1t4-back.svg"
+     },
+     {
+      "back": "farmant-p1t5-back.svg"
+     },
+     {
+      "glow": "farmant-p1t6-glow.svg",
+      "back": "farmant-p1t6-back.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "top": "farmant-p2t1-top.svg"
+     },
+     {
+      "top": "farmant-p2t2-top.svg"
+     },
+     {
+      "top": "farmant-p2t3-top.svg"
+     },
+     {
+      "top": "farmant-p2t4-top.svg"
+     },
+     {
+      "glow": "farmant-p2t5-glow.svg",
+      "top": "farmant-p2t5-top.svg"
+     },
+     {
+      "glow": "farmant-p2t6-glow.svg",
+      "top": "farmant-p2t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "arms": "farmant-p3t1-arms.svg",
+      "top": "farmant-p3t1-top.svg"
+     },
+     {
+      "arms": "farmant-p3t2-arms.svg",
+      "top": "farmant-p3t2-top.svg"
+     },
+     {
+      "arms": "farmant-p3t3-arms.svg",
+      "top": "farmant-p3t3-top.svg"
+     },
+     {
+      "arms": "farmant-p3t4-arms.svg",
+      "top": "farmant-p3t4-top.svg"
+     },
+     {
+      "arms": "farmant-p3t5-arms.svg",
+      "top": "farmant-p3t5-top.svg"
+     },
+     {
+      "glow": "farmant-p3t6-glow.svg",
+      "arms": "farmant-p3t6-arms.svg",
+      "top": "farmant-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "whirligig": {
+   "wingPivot": null,
+   "base": {
+    "water": "whirligig-base-water.svg",
+    "legs": "whirligig-base-legs.svg",
+    "body": "whirligig-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "water": "whirligig-p1t1-water.svg"
+     },
+     {
+      "water": "whirligig-p1t2-water.svg"
+     },
+     {
+      "water": "whirligig-p1t3-water.svg"
+     },
+     {
+      "water": "whirligig-p1t4-water.svg"
+     },
+     {
+      "water": "whirligig-p1t5-water.svg"
+     },
+     {
+      "water": "whirligig-p1t6-water.svg",
+      "glow": "whirligig-p1t6-glow.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "trail": "whirligig-p2t1-trail.svg",
+      "skin": "whirligig-p2t1-skin.svg"
+     },
+     {
+      "trail": "whirligig-p2t2-trail.svg",
+      "skin": "whirligig-p2t2-skin.svg"
+     },
+     {
+      "trail": "whirligig-p2t3-trail.svg",
+      "skin": "whirligig-p2t3-skin.svg"
+     },
+     {
+      "trail": "whirligig-p2t4-trail.svg",
+      "skin": "whirligig-p2t4-skin.svg"
+     },
+     {
+      "trail": "whirligig-p2t5-trail.svg",
+      "skin": "whirligig-p2t5-skin.svg"
+     },
+     {
+      "trail": "whirligig-p2t6-trail.svg",
+      "glow": "whirligig-p2t6-glow.svg",
+      "skin": "whirligig-p2t6-skin.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "skin": "whirligig-p3t1-skin.svg",
+      "arms": "whirligig-p3t1-arms.svg",
+      "top": "whirligig-p3t1-top.svg"
+     },
+     {
+      "skin": "whirligig-p3t2-skin.svg",
+      "arms": "whirligig-p3t2-arms.svg",
+      "top": "whirligig-p3t2-top.svg"
+     },
+     {
+      "skin": "whirligig-p3t3-skin.svg",
+      "arms": "whirligig-p3t3-arms.svg",
+      "top": "whirligig-p3t3-top.svg"
+     },
+     {
+      "skin": "whirligig-p3t4-skin.svg",
+      "arms": "whirligig-p3t4-arms.svg",
+      "top": "whirligig-p3t4-top.svg"
+     },
+     {
+      "skin": "whirligig-p3t5-skin.svg",
+      "arms": "whirligig-p3t5-arms.svg",
+      "top": "whirligig-p3t5-top.svg"
+     },
+     {
+      "glow": "whirligig-p3t6-glow.svg",
+      "skin": "whirligig-p3t6-skin.svg",
+      "arms": "whirligig-p3t6-arms.svg",
+      "top": "whirligig-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "antlion": {
+   "wingPivot": null,
+   "base": {
+    "legs": "antlion-base-legs.svg",
+    "body": "antlion-base-body.svg"
+   },
+   "parts": [
+    [
+     {
+      "arms": "antlion-p1t0-arms.svg"
+     },
+     {
+      "arms": "antlion-p1t1-arms.svg"
+     },
+     {
+      "arms": "antlion-p1t2-arms.svg"
+     },
+     {
+      "arms": "antlion-p1t3-arms.svg"
+     },
+     {
+      "arms": "antlion-p1t4-arms.svg"
+     },
+     {
+      "arms": "antlion-p1t5-arms.svg"
+     },
+     {
+      "glow": "antlion-p1t6-glow.svg",
+      "arms": "antlion-p1t6-arms.svg"
+     }
+    ],
+    [
+     {
+      "water": "antlion-p2t0-water.svg"
+     },
+     {
+      "water": "antlion-p2t1-water.svg"
+     },
+     {
+      "water": "antlion-p2t2-water.svg"
+     },
+     {
+      "water": "antlion-p2t3-water.svg"
+     },
+     {
+      "water": "antlion-p2t4-water.svg"
+     },
+     {
+      "water": "antlion-p2t5-water.svg"
+     },
+     {
+      "water": "antlion-p2t6-water.svg",
+      "glow": "antlion-p2t6-glow.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "top": "antlion-p3t1-top.svg"
+     },
+     {
+      "top": "antlion-p3t2-top.svg"
+     },
+     {
+      "top": "antlion-p3t3-top.svg"
+     },
+     {
+      "top": "antlion-p3t4-top.svg"
+     },
+     {
+      "top": "antlion-p3t5-top.svg"
+     },
+     {
+      "top": "antlion-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "rhinobeetle": {
+   "wingPivot": null,
+   "base": {
+    "legs": "rhinobeetle-base-legs.svg",
+    "body": "rhinobeetle-base-body.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "water": "rhinobeetle-p1t1-water.svg"
+     },
+     {
+      "water": "rhinobeetle-p1t2-water.svg"
+     },
+     {
+      "water": "rhinobeetle-p1t3-water.svg"
+     },
+     {
+      "water": "rhinobeetle-p1t4-water.svg"
+     },
+     {
+      "water": "rhinobeetle-p1t5-water.svg"
+     },
+     {
+      "water": "rhinobeetle-p1t6-water.svg",
+      "glow": "rhinobeetle-p1t6-glow.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "trail": "rhinobeetle-p2t1-trail.svg",
+      "back": "rhinobeetle-p2t1-back.svg"
+     },
+     {
+      "trail": "rhinobeetle-p2t2-trail.svg",
+      "back": "rhinobeetle-p2t2-back.svg"
+     },
+     {
+      "trail": "rhinobeetle-p2t3-trail.svg",
+      "back": "rhinobeetle-p2t3-back.svg"
+     },
+     {
+      "trail": "rhinobeetle-p2t4-trail.svg",
+      "back": "rhinobeetle-p2t4-back.svg"
+     },
+     {
+      "trail": "rhinobeetle-p2t5-trail.svg",
+      "back": "rhinobeetle-p2t5-back.svg"
+     },
+     {
+      "trail": "rhinobeetle-p2t6-trail.svg",
+      "back": "rhinobeetle-p2t6-back.svg"
+     }
+    ],
+    [
+     {
+      "top": "rhinobeetle-p3t0-top.svg"
+     },
+     {
+      "top": "rhinobeetle-p3t1-top.svg"
+     },
+     {
+      "top": "rhinobeetle-p3t2-top.svg"
+     },
+     {
+      "top": "rhinobeetle-p3t3-top.svg"
+     },
+     {
+      "top": "rhinobeetle-p3t4-top.svg"
+     },
+     {
+      "top": "rhinobeetle-p3t5-top.svg"
+     },
+     {
+      "glow": "rhinobeetle-p3t6-glow.svg",
+      "top": "rhinobeetle-p3t6-top.svg"
+     }
+    ]
+   ]
+  },
+  "antnest": {
+   "wingPivot": null,
+   "base": {
+    "legs": "antnest-base-legs.svg",
+    "body": "antnest-base-body.svg",
+    "top": "antnest-base-top.svg"
+   },
+   "parts": [
+    [
+     {},
+     {
+      "trail": "antnest-p1t1-trail.svg",
+      "skin": "antnest-p1t1-skin.svg"
+     },
+     {
+      "trail": "antnest-p1t2-trail.svg",
+      "skin": "antnest-p1t2-skin.svg"
+     },
+     {
+      "trail": "antnest-p1t3-trail.svg",
+      "skin": "antnest-p1t3-skin.svg"
+     },
+     {
+      "trail": "antnest-p1t4-trail.svg",
+      "skin": "antnest-p1t4-skin.svg"
+     },
+     {
+      "trail": "antnest-p1t5-trail.svg",
+      "skin": "antnest-p1t5-skin.svg",
+      "top": "antnest-p1t5-top.svg"
+     },
+     {
+      "trail": "antnest-p1t6-trail.svg",
+      "glow": "antnest-p1t6-glow.svg",
+      "skin": "antnest-p1t6-skin.svg",
+      "top": "antnest-p1t6-top.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "back": "antnest-p2t1-back.svg"
+     },
+     {
+      "back": "antnest-p2t2-back.svg"
+     },
+     {
+      "arms": "antnest-p2t3-arms.svg",
+      "back": "antnest-p2t3-back.svg"
+     },
+     {
+      "arms": "antnest-p2t4-arms.svg",
+      "back": "antnest-p2t4-back.svg"
+     },
+     {
+      "arms": "antnest-p2t5-arms.svg",
+      "back": "antnest-p2t5-back.svg"
+     },
+     {
+      "glow": "antnest-p2t6-glow.svg",
+      "arms": "antnest-p2t6-arms.svg",
+      "back": "antnest-p2t6-back.svg"
+     }
+    ],
+    [
+     {},
+     {
+      "back": "antnest-p3t1-back.svg"
+     },
+     {
+      "back": "antnest-p3t2-back.svg"
+     },
+     {
+      "back": "antnest-p3t3-back.svg"
+     },
+     {
+      "back": "antnest-p3t4-back.svg"
+     },
+     {
+      "back": "antnest-p3t5-back.svg"
+     },
+     {
+      "glow": "antnest-p3t6-glow.svg",
+      "back": "antnest-p3t6-back.svg"
+     }
+    ]
+   ]
+  }
+ }
+}

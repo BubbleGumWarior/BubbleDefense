@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "design/prototype/home/project/Main.dc.html"
+        ],
+        "createdAt": "2026-12-15T19:39:56.827Z",
+        "reason": "Radial gradients are light effects painted over the garden illustration (lantern glow, bud glow, tap-target highlight, bubble sheen), not a decorative background wash on a dark UI page."
+      }
+    ]
+  }
+}

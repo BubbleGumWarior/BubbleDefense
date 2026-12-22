@@ -1,0 +1,10 @@
+.godot/
+.mono/
+bin/
+obj/
+*.apk
+*.aab
+*.idsig
+build/
+data_*/
+mono_crash.*.json
