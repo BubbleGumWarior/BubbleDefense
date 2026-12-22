@@ -605,6 +605,9 @@ public partial class Home : Control
 		_cq = Mathf.Min(W, 2.2236f * H) / 100f;
 		LayoutHud();
 		LayoutToast();
+		// The on-screen keyboard shrinks the window; rebuilding now would free the focused field and close the keyboard.
+		// The keyboard closing resizes again, and that rebuild catches up.
+		if (GetViewport().GuiGetFocusOwner() is LineEdit) return;
 		if (_openScreen != null) BuildScreen(_openScreen, animate: false);
 		if (_modeSheet != null) ShowModes(_modeMap, _modeMapId, _modeAsk);
 		if (_coopSheet != null) ShowCoop(_coopView);
